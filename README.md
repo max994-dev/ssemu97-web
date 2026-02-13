@@ -64,7 +64,3 @@ This repository contains the web frontend for the SSEMU project. It is a PHP-bas
 - Fork the repository and create a feature branch for your changes.
 - Follow existing coding style in `app/` and related PHP files.
 - Submit a pull request with a clear description of your changes.
-
-### License
-
-Add your project license information here (e.g. MIT, GPL, proprietary). If the project already has a license file, reference it in this section.
