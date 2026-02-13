@@ -1,0 +1,13 @@
+.ui-widget-content {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.ui-widget.ui-widget-content {
+    border-color: #555555;
+}
+
+.ui-widget-shadow {
+    -webkit-box-shadow: 0 0 5px #454545;
+    box-shadow: 0 0 5px #454545;
+}

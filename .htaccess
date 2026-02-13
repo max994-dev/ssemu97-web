@@ -1,0 +1,40 @@
+# Enable directory browsing (optional - remove if you want to disable)
+Options -Indexes +FollowSymLinks
+
+# Set default index file
+DirectoryIndex index.php index.html
+
+# Allow all access (for local development - Apache 2.4)
+Require all granted
+
+# Enable GZIP compression
+<IfModule mod_deflate.c>
+	AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Browser caching
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresByType image/jpeg "access plus 1 year"
+	ExpiresByType image/png "access plus 1 year"
+	ExpiresByType image/gif "access plus 1 year"
+	ExpiresByType text/css "access plus 1 month"
+	ExpiresByType application/javascript "access plus 1 month"
+	ExpiresByType text/javascript "access plus 1 month"
+</IfModule>
+
+# Enable URL rewriting
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	RewriteBase /
+	
+	# Don't rewrite if file or directory exists
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	
+	# Don't rewrite assets, admin files, or API endpoints
+	RewriteCond %{REQUEST_URI} !^/(assets|app|config|data|tools|mods/auth|client_launcher|cache)/
+	
+	# Rewrite everything else to index.php
+	RewriteRule ^(.*)$ index.php [L,QSA]
+</IfModule>

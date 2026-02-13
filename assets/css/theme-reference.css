@@ -1,0 +1,1126 @@
+/* ==========================================================================
+   Fantasy RPG / MMORPG Dark Theme - Bootstrap 5.3.8 Overrides
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Theme Color Variables (Bootstrap Variables)
+   -------------------------------------------------------------------------- */
+   :root {
+    /* Core Theme Colors */
+    --theme-primary: #00bbd4;
+    --theme-primary-rgb: 0, 188, 212;
+    --theme-primary-light: #60a5fa;
+    --theme-primary-light-rgb: 96, 165, 250;
+    --theme-primary-dark: #2563eb;
+    --theme-primary-dark-rgb: 37, 99, 235;
+    --theme-primary-darker: #1d4ed8;
+    --theme-primary-darker-rgb: 29, 78, 216;
+    
+    --theme-secondary: #64748b;
+    --theme-secondary-rgb: 100, 116, 139;
+    --theme-secondary-light: #94a3b8;
+    --theme-secondary-light-rgb: 148, 163, 184;
+    --theme-secondary-dark: #475569;
+    --theme-secondary-dark-rgb: 71, 85, 105;
+    
+    --theme-success: #22c55e;
+    --theme-success-rgb: 34, 197, 94;
+    --theme-success-light: #4ade80;
+    --theme-success-light-rgb: 74, 222, 128;
+    --theme-success-dark: #16a34a;
+    --theme-success-dark-rgb: 22, 163, 74;
+    
+    --theme-warning: #f8bd0b;
+    --theme-warning-rgb: 248, 189, 11;
+    --theme-warning-light: #f8bd0b;
+    --theme-warning-light-rgb: 248, 189, 11;
+    --theme-warning-dark: #e7a60a;
+    --theme-warning-dark-rgb: 231, 166, 10;
+    
+    --theme-danger: #ef4444;
+    --theme-danger-rgb: 239, 68, 68;
+    --theme-danger-light: #f87171;
+    --theme-danger-light-rgb: 248, 113, 113;
+    --theme-danger-dark: #dc2626;
+    --theme-danger-dark-rgb: 220, 38, 38;
+    
+    --theme-info: #00bbd4;
+    --theme-info-rgb: 0, 188, 212;
+    --theme-info-light: #4dd0e1;
+    --theme-info-light-rgb: 77, 208, 225;
+    
+    --theme-dark: #0f172a;
+    --theme-dark-rgb: 15, 23, 42;
+
+    --theme-purple: #800080;
+    --theme-purple-rgb: 128, 0, 128;
+    --theme-purple-light: #b300b3;
+    --theme-purple-light-rgb: 179, 0, 179;
+    --theme-purple-dark: #4d004d;
+    --theme-purple-dark-rgb: 77, 0, 77;
+
+    /* Background Colors */
+    --theme-bg-base: #0a0e1a;
+    --theme-bg-gradient-start: #1a1f35;
+    --theme-bg-gradient-end: #0f1419;
+    --theme-bg-panel: #0f172a;
+    --theme-bg-panel-hover: #1e293b;
+    --theme-bg-input: #0f172a;
+
+    /* Text Colors */
+    --theme-text-primary: #edf0f3;
+    --theme-text-secondary: #94a3b8;
+    --theme-text-muted: #64748b;
+
+    /* Border Colors */
+    --theme-border: #334155;
+    --theme-border-light: rgba(51, 65, 85, 0.5);
+
+    /* Bootstrap Color Overrides */
+    --bs-primary: var(--theme-primary);
+    --bs-primary-rgb: var(--theme-primary-rgb);
+    --bs-secondary: var(--theme-secondary);
+    --bs-secondary-rgb: var(--theme-secondary-rgb);
+    --bs-success: var(--theme-success);
+    --bs-success-rgb: var(--theme-success-rgb);
+    --bs-warning: var(--theme-warning);
+    --bs-warning-rgb: var(--theme-warning-rgb);
+    --bs-danger: var(--theme-danger);
+    --bs-danger-rgb: var(--theme-danger-rgb);
+    --bs-info: var(--theme-info);
+    --bs-info-rgb: var(--theme-info-rgb);
+    --bs-dark: var(--theme-dark);
+    --bs-dark-rgb: var(--theme-dark-rgb);
+
+    /* Bootstrap Background & Text */
+    --bs-body-bg: var(--theme-bg-base);
+    --bs-body-color: var(--theme-text-primary);
+    --bs-emphasis-color: #ffffff;
+    --bs-secondary-bg: var(--theme-bg-panel);
+    --bs-tertiary-bg: var(--theme-border);
+
+    /* Bootstrap Borders */
+    --bs-border-color: var(--theme-border);
+    --bs-border-color-translucent: var(--theme-border-light);
+    --bs-border-radius: 6px;
+    --bs-border-radius-sm: 4px;
+    --bs-border-radius-lg: 8px;
+
+    /* Typography */
+    --bs-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --bs-font-size-base: 0.8rem;
+    --bs-font-weight-normal: 400;
+    --bs-font-weight-semibold: 600;
+    --bs-font-weight-bold: 700;
+    --bs-line-height-base: 1.5;
+
+    /* Shadows (Magical Glow Effect) */
+    --bs-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    --bs-box-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+    --bs-box-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.5);
+    --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+
+    /* Bootstrap Links */
+    --bs-link-color: var(--theme-primary);
+    --bs-link-hover-color: var(--theme-primary-light);
+
+    /* Bootstrap Component States */
+    --bs-component-active-bg: var(--theme-primary);
+    --bs-component-active-color: #ffffff;
+
+    /* Corner Bracket Size */
+    --bracket-size: 8px;
+    --bracket-thickness: 2px;
+
+    --item-opacity: 0.7;
+    --item-shadow-opacity: 0.3;
+}
+
+/* --------------------------------------------------------------------------
+   Base Theme Setup
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   Background Textures & Patterns
+   -------------------------------------------------------------------------- */
+body {
+    height: 100%;
+    background-attachment: fixed;
+    background-image: url('../images/bg1.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    overflow-y: hidden !important;
+}
+
+/* Allow body to scroll on mobile */
+@media (max-width: 991.98px) {
+    body {
+        height: auto !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+    }
+}
+
+footer {
+    background: linear-gradient(135deg, var(--theme-bg-panel) 0%, var(--theme-bg-panel-hover) 100%);
+    border-top: 2px solid var(--bs-border-color);
+    margin-top: auto;
+}
+
+footer.border-top {
+    border-top-color: var(--bs-border-color) !important;
+}
+
+label,
+span,
+p,
+li,
+ol {
+    font-size: var(--bs-font-size-base);
+    color: var(--theme-text-primary) !important;
+}
+
+img {
+    border: 0;
+}
+
+a {
+    color: var(--bs-link-color);
+    text-decoration: none;
+    transition: color 0.15s ease-in-out;
+}
+
+a:hover {
+    color: var(--bs-link-hover-color);
+}
+
+.text-purple {
+    color: var(--theme-purple-light) !important;
+}
+
+/* Row Highlight */
+
+/* Links with teal color */
+a.text-teal {
+    color: var(--theme-info) !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+}
+
+a.text-teal:hover {
+    color: var(--theme-info-light) !important;
+    text-shadow: 0 0 8px rgba(var(--theme-info-rgb), 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   Bootstrap Button Overrides
+   -------------------------------------------------------------------------- */
+.btn {
+    font-weight: var(--bs-font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: var(--bs-font-size-base);
+    padding: 0.3rem .5rem;
+    border-radius: var(--bs-border-radius);
+    transition: all 0.2s ease-in-out;
+    box-shadow: var(--bs-box-shadow-sm);
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+td .btn {   
+    padding: 0.2rem .5rem !important;
+    font-size: var(--bs-font-size-base) !important;
+    line-height: 1.5 !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--bs-box-shadow);
+}
+
+.btn:focus {
+    box-shadow: 0 0 0 2px rgba(var(--theme-primary-rgb), 0.3);
+}
+
+/* Primary Button - Futuristic Style */
+.btn-primary {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-primary-rgb), 0.9) 0%,
+            var(--theme-primary-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-primary-rgb), 0.8) !important;
+    color: #ffffff !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-primary-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-primary-rgb), 0.3) !important;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg,
+            var(--theme-primary) 0%,
+            var(--theme-primary-dark) 100%) !important;
+    border-color: var(--theme-primary-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-primary-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-primary-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-primary-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Outline Primary Button */
+.btn-outline-primary {
+    background: transparent !important;
+    border: 2px solid rgba(var(--theme-primary-rgb), 0.6) !important;
+    color: var(--theme-text-secondary) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 0 10px rgba(var(--theme-primary-rgb), 0.2) !important;
+}
+
+.btn-outline-primary:hover {
+    background: rgba(var(--theme-primary-rgb), 0.2) !important;
+    border-color: rgba(var(--theme-primary-rgb), 0.9) !important;
+    color: rgba(255, 255, 255, 1) !important;
+    box-shadow:
+        0 0 20px rgba(var(--theme-primary-rgb), 0.4) !important;
+    transform: translateY(-2px);
+}
+
+/* Secondary Button - Futuristic Style */
+.btn-secondary {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-secondary-rgb), 0.9) 0%,
+            var(--theme-secondary-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-secondary-rgb), 0.8) !important;
+    color: #ffffff !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-secondary-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-secondary-rgb), 0.3) !important;
+    
+}
+
+.btn-secondary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg,
+            var(--theme-secondary) 0%,
+            var(--theme-secondary-dark) 100%) !important;
+    border-color: var(--theme-secondary-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-secondary-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-secondary-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-secondary:hover::before {
+    left: 100%;
+}
+
+.btn-secondary:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-secondary-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Success Button - Futuristic Style */
+.btn-success {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-success-rgb), 0.9) 0%,
+            var(--theme-success-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-success-rgb), 0.8) !important;
+    color: #ffffff !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-success-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-success-rgb), 0.3) !important;
+    
+}
+
+.btn-success::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg,
+            var(--theme-success) 0%,
+            var(--theme-success-dark) 100%) !important;
+    border-color: var(--theme-success-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-success-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-success-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-success:hover::before {
+    left: 100%;
+}
+
+.btn-success:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-success-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Danger Button - Futuristic Style */
+.btn-danger {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-danger-rgb), 0.9) 0%,
+            var(--theme-danger-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-danger-rgb), 0.8) !important;
+    color: #ffffff !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-danger-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-danger-rgb), 0.3) !important;
+   
+}
+
+.btn-danger::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg,
+            var(--theme-danger) 0%,
+            var(--theme-danger-dark) 100%) !important;
+    border-color: var(--theme-danger-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-danger-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-danger-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-danger:hover::before {
+    left: 100%;
+}
+
+.btn-danger:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-danger-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Warning Button - Futuristic Style */
+.btn-warning {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-warning-rgb), 0.9) 0%,
+            var(--theme-warning-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-warning-rgb), 0.8) !important;
+    color: #000000 !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-warning-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-warning-rgb), 0.3) !important;
+    
+}
+
+.btn-warning::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg,
+            var(--theme-warning) 0%,
+            var(--theme-warning-dark) 100%) !important;
+    border-color: var(--theme-warning-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-warning-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-warning-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-warning:hover::before {
+    left: 100%;
+}
+
+.btn-warning:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-warning-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Info Button - Futuristic Style */
+.btn-info {
+    background: linear-gradient(135deg,
+            rgba(var(--theme-info-rgb), 0.9) 0%,
+            var(--theme-info-dark) 100%) !important;
+    border: 2px solid rgba(var(--theme-info-rgb), 0.8) !important;
+    color: #ffffff !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow:
+        0 4px 15px rgba(var(--theme-info-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(var(--theme-info-rgb), 0.3) !important;
+    
+}
+
+.btn-info::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s;
+}
+
+.btn-info:hover {
+    background: linear-gradient(135deg,
+            var(--theme-info) 0%,
+            var(--theme-info-dark) 100%) !important;
+    border-color: var(--theme-info-light) !important;
+    box-shadow:
+        0 6px 25px rgba(var(--theme-info-rgb), 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 25px rgba(var(--theme-info-rgb), 0.5) !important;
+    transform: translateY(-2px);
+}
+
+.btn-info:hover::before {
+    left: 100%;
+}
+
+.btn-info:active {
+    transform: translateY(0);
+    box-shadow:
+        0 2px 10px rgba(var(--theme-info-rgb), 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+.btn-outline-secondary {
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: #ffffff;
+}
+
+
+/* --------------------------------------------------------------------------
+   Bootstrap Table Overrides
+   -------------------------------------------------------------------------- */
+.table {
+    color: var(--bs-body-color);
+    border-color: var(--bs-border-color);
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    
+}
+
+/* Vertically center all table cell content */
+.table td,
+.table th {
+    vertical-align: middle !important;
+    font-size: var(--bs-font-size-base);
+    text-align: center;
+}
+
+.table-dark {
+    --bs-table-bg: rgba(var(--theme-dark-rgb), 0.8);
+    --bs-table-color: var(--theme-text-primary);
+    --bs-table-border-color: var(--theme-border);
+    --bs-table-striped-bg: rgba(var(--theme-secondary-rgb), 0.2);
+    --bs-table-hover-bg: rgba(var(--theme-primary-rgb), 0.1);
+}
+
+.table-striped>tbody>tr:nth-of-type(odd)>td,
+.table-striped>tbody>tr:nth-of-type(odd)>th {
+    --bs-table-accent-bg: var(--bs-tertiary-bg);
+}
+
+.table-hover>tbody>tr:hover>td,
+.table-hover>tbody>tr:hover>th {
+    --bs-table-accent-bg: rgba(var(--theme-primary-rgb), 0.1);
+}
+
+.table .alt1 {
+    background-color: var(--bs-body-bg);
+}
+
+.table .alt2 {
+    background-color: var(--bs-tertiary-bg);
+}
+
+/* Standardize form spacing */
+form {
+    margin-bottom: 1.5rem;
+}
+
+/* Standardize section spacing */
+[id$="-section"]>div,
+[id$="_mods"] {
+    padding: 1rem 0;
+}
+
+/* Standardize message container spacing */
+.message-container {
+    margin: 1rem 0;
+}
+
+
+
+/* --------------------------------------------------------------------------
+   Bootstrap Card Overrides
+   -------------------------------------------------------------------------- */
+.card {
+    background: rgba(var(--theme-dark-rgb), 0.5) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(var(--theme-border-rgb), 0.4) !important;
+    border-radius: 20px !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(var(--theme-border-rgb), 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        0 0 20px rgba(var(--theme-border-rgb), 0.15) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    /* min-height: 250px; */
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(var(--theme-primary-rgb), 0.6) 20%,
+            rgba(var(--theme-primary-rgb), 0.8) 50%,
+            rgba(var(--theme-primary-rgb), 0.6) 80%,
+            transparent 100%);
+    opacity: 0.8;
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+
+    0%,
+    100% {
+        opacity: 0.3;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.card:hover {
+    border-color: rgba(var(--theme-primary-rgb), 0.7) !important;
+    box-shadow:
+        0 12px 40px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(var(--theme-primary-rgb), 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15),
+        0 0 30px rgba(var(--theme-primary-rgb), 0.3) !important;
+    transform: translateY(-2px);
+}
+
+.card-header {
+    color: var(--bs-body-color);
+    font-weight: var(--bs-font-weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background: linear-gradient(135deg,
+            rgba(var(--theme-secondary-dark-rgb), 0.2) 0%,
+            rgba(var(--theme-secondary-dark-rgb), 0.4) 100%) !important;
+    /* border-bottom: 2px solid rgba(var(--theme-primary-rgb), 0.5) !important; */
+    padding: .5rem .75rem !important;
+    position: relative;
+}
+
+.card-header::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(var(--theme-primary-rgb), 0.8) 50%,
+            transparent 100%);
+    box-shadow: 0 0 10px rgba(var(--theme-primary-rgb), 0.6);
+}
+
+.card-header h5,
+.card-header h6 {
+    color: var(--theme-text-primary) !important;
+    text-shadow: 0 0 10px rgba(var(--theme-primary-rgb), 0.5);
+    font-weight: 700 !important;
+    letter-spacing: 1px;
+}
+
+.card-header button {
+    background: transparent !important;
+    border: none !important;
+    padding: 1px !important;
+    margin: 0 !important;
+}
+
+.card-body {
+    background: rgba(var(--theme-dark-rgb), 0.5) !important;
+    color: var(--theme-text-primary) !important;
+    padding: 1rem;
+}
+
+.card-footer {
+    background-color: var(--bs-tertiary-bg);
+    border-top: 1px solid var(--bs-border-color);
+    padding: 0.75rem 1rem;
+}
+
+
+/* Table styling inside cards */
+.card .table {
+    color: var(--theme-text-primary) !important;
+    background: transparent !important;
+}
+
+.card .table thead th {
+    background: rgba(var(--theme-dark-rgb), 0.6) !important;
+    border-bottom: 2px solid rgba(var(--theme-primary-rgb), 0.4) !important;
+    color: var(--theme-text-primary) !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: var(--bs-font-size-base);
+    padding: .5rem .75rem !important;
+}
+
+.card .table tbody tr {
+    border-bottom: 1px solid rgba(var(--theme-primary-rgb), 0.15) !important;
+    transition: all 0.2s ease;
+}
+
+.card .table tbody tr:hover {
+    background: rgba(var(--theme-primary-rgb), 0.1) !important;
+    box-shadow: inset 0 0 10px rgba(var(--theme-primary-rgb), 0.2);
+}
+
+.card .table tbody td {
+    border-color: rgba(var(--theme-primary-rgb), 0.1) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Bootstrap Popover Overrides
+   -------------------------------------------------------------------------- */
+/* .popover {
+    background: var(--theme-bg-panel) !important;
+    border: 1px solid var(--theme-border) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6) !important;
+    z-index: 1100 !important;
+}
+
+.popover-header {
+    background: var(--theme-bg-panel-hover) !important;
+    border-bottom: 1px solid var(--theme-border) !important;
+    color: var(--theme-text-primary) !important;
+    font-weight: var(--bs-font-weight-semibold) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+}
+
+.popover-body {
+    color: var(--theme-text-primary) !important;
+    background: var(--theme-bg-panel) !important;
+    min-width: 400px !important;
+}
+
+.popover-arrow::before {
+    border-top-color: var(--theme-border) !important;
+    border-bottom-color: var(--theme-border) !important;
+}
+
+.popover-arrow::after {
+    border-top-color: var(--theme-bg-panel) !important;
+    border-bottom-color: var(--theme-bg-panel) !important;
+} */
+
+.dropdown-menu {
+    background: var(--theme-bg-panel) !important;
+    border: 1px solid var(--theme-border) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6) !important;
+    z-index: 1100 !important;
+}
+
+.dropdown-item {
+    color: var(--theme-text-primary) !important;
+}
+
+.dropdown-item:hover {
+    background: rgba(0, 188, 212, 0.15) !important;
+    color: var(--theme-info-light) !important;
+}
+
+.dropdown-item.text-danger:hover {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #ef4444;
+}
+
+.dropdown-header {
+    color: var(--theme-text-secondary) !important;
+    font-size: var(--bs-font-size-base);
+    font-weight: var(--bs-font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.dropdown-divider {
+    border-color: var(--bs-border-color);
+}
+
+/* --------------------------------------------------------------------------
+   Bootstrap Modal Overrides
+   -------------------------------------------------------------------------- */
+.modal {
+    z-index: 1055 !important;
+}
+
+.modal-backdrop {
+    z-index: 1050 !important;
+}
+
+.modal-content {
+    background: var(--theme-bg-panel) !important;
+    border: 1px solid var(--theme-border) !important;
+    border-radius: 4px !important;
+    color: var(--theme-text-primary) !important;
+    position: relative;
+    z-index: 1056 !important;
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--theme-border) !important;
+    padding: 20px 25px !important;
+}
+
+.modal-title {
+    color: var(--theme-text-primary) !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    font-size: var(--bs-font-size-base) !important;
+}
+
+.modal-body {
+    padding: 25px !important;
+}
+
+.modal-body .form-control {
+    background: var(--theme-bg-input) !important;
+    border: 1px solid var(--theme-border) !important;
+    color: var(--theme-text-primary) !important;
+}
+
+.modal-body .form-control:focus {
+    border-color: var(--theme-info) !important;
+}
+
+.modal-separator {
+    margin: 20px 0;
+    position: relative;
+}
+
+.modal-separator::before,
+.modal-separator::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--theme-light-blue), transparent);
+}
+
+.modal-separator .diamond-icon {
+    margin: 0 10px;
+}
+
+.btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* --------------------------------------------------------------------------
+   Bootstrap Alert Overrides
+   -------------------------------------------------------------------------- */
+.alert {
+    border-radius: var(--bs-border-radius);
+}
+
+.alert-info {
+    background-color: rgba(6, 182, 212, 0.15);
+    border-color: var(--bs-info);
+    color: var(--bs-info);
+}
+
+/* --------------------------------------------------------------------------
+   Header Overrides - Game-like Style
+   -------------------------------------------------------------------------- */
+/* Header styling (theme-specific, not layout) */
+header {
+    min-height: 70px !important;
+    height: 70px !important;
+    background: transparent !important;
+    border: none !important;
+    border-bottom: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    position: relative;
+    z-index: 1000 !important;
+    overflow: visible !important;
+}
+
+/* --------------------------------------------------------------------------
+   Form Controls with Corner Brackets
+   -------------------------------------------------------------------------- */
+
+
+/* --------------------------------------------------------------------------
+   Bootstrap Form Control Overrides
+   -------------------------------------------------------------------------- */
+
+.form-label {
+    color: var(--bs-body-color);
+    font-size: var(--bs-font-size-base);
+    font-weight: var(--bs-font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.form-check-input {
+    background-color: var(--bs-secondary-bg);
+    border: 1px solid var(--bs-border-color);
+    accent-color: var(--bs-primary);
+}
+
+.form-check-input:checked {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.form-check-input:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 2px rgba(var(--theme-primary-rgb), 0.3);
+}
+
+.form-check-label {
+    color: var(--bs-body-color);
+    cursor: pointer;
+    font-size: var(--bs-font-size-base);
+}
+
+.form-control,
+.form-select,
+input:not(.form-check-input, .btn),
+textarea,
+select {
+    position: relative;
+    background: var(--theme-bg-input) !important;
+    border: 1px solid var(--theme-border) !important;
+    color: var(--theme-text-primary) !important;
+    padding: .375rem .75rem !important;
+    border-radius: 4px !important;
+    transition: all 0.3s ease !important;
+    font-size: var(--bs-font-size-base) !important;
+    line-height: 1.5 !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+input:not(.form-check-input, .btn):focus,
+textarea:focus,
+select:focus {
+    background: var(--theme-bg-input) !important;
+    border-color: var(--theme-info) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px var(--theme-teal-glow) !important;
+    position: relative;
+}
+
+.form-control:focus::before,
+.form-select:focus::before,
+input:not(.form-check-input, .btn):focus::before,
+textarea:focus::before,
+select:focus::before,
+.form-control:focus::after,
+.form-select:focus::after,
+input:not(.form-check-input, .btn):focus::after,
+textarea:focus::after,
+select:focus::after {
+    content: '';
+    position: absolute;
+    width: var(--bracket-size);
+    height: var(--bracket-size);
+    border: var(--bracket-thickness) solid var(--theme-info);
+    z-index: 10;
+    pointer-events: none;
+}
+
+.form-control:focus::before,
+.form-select:focus::before,
+input:not(.form-check-input, .btn):focus::before,
+textarea:focus::before,
+select:focus::before {
+    top: -1px;
+    left: -1px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.form-control:focus::after,
+.form-select:focus::after,
+input:not(.form-check-input, .btn):focus::after,
+textarea:focus::after,
+select:focus::after {
+    bottom: -1px;
+    right: -1px;
+    border-left: none;
+    border-top: none;
+}
+
+/* --------------------------------------------------------------------------
+   Utility Classes
+   -------------------------------------------------------------------------- */
+.text-teal {
+    color: var(--theme-info) !important;
+}
+
+.bg-panel {
+    background: var(--theme-bg-panel) !important;
+}
+
+.border-teal {
+    border-color: var(--theme-info) !important;
+}
+
+/* Section Headers */
+h2.text-center {
+    color: var(--theme-text-primary) !important;
+    text-shadow: 0 0 15px rgba(var(--theme-primary-rgb), 0.5);
+    font-weight: 700 !important;
+    letter-spacing: 2px;
+    margin-bottom: 2rem !important;
+}
+
+/* Badge styling */
+.badge {
+    border-radius: 6px !important;
+    padding: 0.35em 0.65em !important;
+    font-weight: 600 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+.badge.bg-teal {
+    background: rgba(var(--theme-info-rgb), 0.8) !important;
+    box-shadow: 0 0 10px rgba(var(--theme-info-rgb), 0.4) !important;
+}
+
+/* Row highlight with teal border */
+.row-highlight {
+    background: rgba(var(--theme-primary-rgb), 0.15) !important;
+    box-shadow: inset 0 0 10px rgba(var(--theme-primary-rgb), 0.3) !important;
+}
+
+
+.container-fluid>.row>.col-12 {
+    position: relative;
+    z-index: 1;
+
+}

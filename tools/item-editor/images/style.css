@@ -1,0 +1,51 @@
+body {
+    /* Use correct case for background image filename (Linux is case-sensitive) */
+    background-image: url(background.JPG);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000000;
+    color: #292929;
+}
+
+.input {
+    background-image: url(titlebar.jpg);
+    background-position: center;
+    border: solid 1px black;
+    font-family: "Arial, Helvetica, sans-serif";
+    font-size: 9pt;
+    color: #c9925d;
+}
+
+.text_login {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: #EBEBEB;
+}
+
+.button {
+    background-image: url(titlebar.jpg);
+    background-position: center;
+    border: none;
+    cursor: pointer;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 9px;
+    color: #EBEBEB;
+    padding-left: 1px;
+    padding-right: 1px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+.logout:link, .logout:visited, .logout:active {
+    font-family: Verdana, Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    color: #E3E3E7;
+    text-decoration: none;
+}
+
+.logout:hover {
+    font-family: Verdana, Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    color: #E3E3E7;
+    text-decoration: underline;
+}

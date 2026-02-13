@@ -1,0 +1,102 @@
+[
+    {
+        "id": "auction_6970da4552a38",
+        "itemHex": "e05cffc3aa5d41060000000000000000",
+        "itemName": "Bronze Helm +11+L+Def+10%\/Ref+5%",
+        "startTime": "2026-01-21 15:53:09",
+        "endTime": "2026-01-21 15:53:19",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 15:53:09",
+        "delivered": false
+    },
+    {
+        "id": "auction_6970da54b8b58",
+        "itemHex": "e05cff2f8d52e10a0000000000000000",
+        "itemName": "Bronze Helm +11+L+Def+10%\/DmgDec+4%",
+        "startTime": "2026-01-21 15:53:24",
+        "endTime": "2026-01-21 15:56:41",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 15:53:24",
+        "delivered": false
+    },
+    {
+        "id": "auction_6970db1e616cf",
+        "itemHex": "e55cff24569f19220000000000000000",
+        "itemName": "Leather Helm +11+L+Def+10%\/HP+4%",
+        "startTime": "2026-01-21 15:56:46",
+        "endTime": "2026-01-21 15:58:40",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 15:56:46",
+        "delivered": true
+    },
+    {
+        "id": "auction_6970db9601e97",
+        "itemHex": "625cff3eb587d48a0000000000000000",
+        "itemName": "Pad Boots +11+L+Def+10%\/DmgDec+4%",
+        "startTime": "2026-01-21 15:58:46",
+        "endTime": "2026-01-21 16:11:27",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 15:58:46",
+        "delivered": false
+    },
+    {
+        "id": "auction_6970de94e6c10",
+        "itemHex": "245cff8af3783e8a0000000000000000",
+        "itemName": "Bone Pants +11+L+Def+10%\/DmgDec+4%",
+        "startTime": "2026-01-21 16:11:32",
+        "endTime": "2026-01-21 16:14:03",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 16:11:32",
+        "delivered": true
+    },
+    {
+        "id": "auction_6970df31adf5c",
+        "itemHex": "455cff99ff551d8a0000000000000000",
+        "itemName": "Leather Gloves +11+L+Def+10%\/DmgDec+4%",
+        "startTime": "2026-01-21 16:14:09",
+        "endTime": "2026-01-21 16:48:26",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 16:14:09",
+        "delivered": true,
+        "refunded": true
+    },
+    {
+        "id": "auction_6970e740ae4f2",
+        "itemHex": "6a5cff9289accba20000000000000000",
+        "itemName": "Vine Boots +11+L+Def+10%\/HP+4%",
+        "startTime": "2026-01-21 16:48:32",
+        "endTime": "2026-01-21 17:48:34",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 16:48:32",
+        "delivered": false,
+        "refunded": false
+    },
+    {
+        "id": "auction_6970f55b042d7",
+        "itemHex": "055cff61ed04e7a20000000000000000",
+        "itemName": "Leather Armor +11+L+Def+10%\/HP+4%",
+        "startTime": "2026-01-21 17:48:43",
+        "endTime": "2026-01-28 17:48:43",
+        "status": "finalized",
+        "createdBy": "system",
+        "createdAt": "2026-01-21 17:48:43",
+        "delivered": false
+    },
+    {
+        "id": "auction_697aa38502e9e",
+        "itemHex": "245cff1ff5e8cfa80000000000000000",
+        "itemName": "Bone Pants +11+L+DmgDec+4%\/HP+4%",
+        "startTime": "2026-01-29 02:02:13",
+        "endTime": "2026-02-05 02:02:13",
+        "status": "active",
+        "createdBy": "system",
+        "createdAt": "2026-01-29 02:02:13"
+    }
+]

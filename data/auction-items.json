@@ -1,0 +1,1142 @@
+[
+    {
+        "hex": "e05cff2ce9eb48060000000000000000",
+        "name": "Bronze Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Bronze Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "e05cff296ca0a20a0000000000000000",
+        "name": "Bronze Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bronze Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e05cff8a8f7099220000000000000000",
+        "name": "Bronze Helm +11+L+Def+10%\/HP+4%",
+        "description": "Bronze Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e05cff715d4d670c0000000000000000",
+        "name": "Bronze Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bronze Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e05cff800d646c240000000000000000",
+        "name": "Bronze Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Bronze Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e05cffeedf6c1f280000000000000000",
+        "name": "Bronze Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bronze Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "005cffdaa46c7c860000000000000000",
+        "name": "Bronze Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Bronze Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "005cffaae92a728a0000000000000000",
+        "name": "Bronze Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bronze Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "005cffdc4d7f5ba20000000000000000",
+        "name": "Bronze Armor +11+L+Def+10%\/HP+4%",
+        "description": "Bronze Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "005cff1ddbdb0f8c0000000000000000",
+        "name": "Bronze Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bronze Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "005cffcaf91aeca40000000000000000",
+        "name": "Bronze Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Bronze Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "005cffc933ba5fa80000000000000000",
+        "name": "Bronze Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bronze Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "405cff495b6a37860000000000000000",
+        "name": "Bronze Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Bronze Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "405cff2481150e8a0000000000000000",
+        "name": "Bronze Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bronze Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "405cffac885133a20000000000000000",
+        "name": "Bronze Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Bronze Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "405cffddd4ca678c0000000000000000",
+        "name": "Bronze Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bronze Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "405cffd665f343a40000000000000000",
+        "name": "Bronze Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Bronze Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "405cffa22f8bbea80000000000000000",
+        "name": "Bronze Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bronze Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "205cff831ad199860000000000000000",
+        "name": "Bronze Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Bronze Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "205cff3b41dfe38a0000000000000000",
+        "name": "Bronze Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bronze Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "205cff8ca757b0a20000000000000000",
+        "name": "Bronze Pants +11+L+Def+10%\/HP+4%",
+        "description": "Bronze Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "205cff32d99d778c0000000000000000",
+        "name": "Bronze Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bronze Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "205cff865a9fc0a40000000000000000",
+        "name": "Bronze Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Bronze Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "205cffd9b2c630a80000000000000000",
+        "name": "Bronze Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bronze Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "605cff703c8f39860000000000000000",
+        "name": "Bronze Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Bronze Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "605cffe909e2938a0000000000000000",
+        "name": "Bronze Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bronze Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "605cff9d04ad42a20000000000000000",
+        "name": "Bronze Boots +11+L+Def+10%\/HP+4%",
+        "description": "Bronze Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "605cff789cce548c0000000000000000",
+        "name": "Bronze Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bronze Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "605cffb11a9dd0a40000000000000000",
+        "name": "Bronze Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Bronze Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "605cffcf87e366a80000000000000000",
+        "name": "Bronze Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bronze Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e55cff1c655941060000000000000000",
+        "name": "Leather Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Leather Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "e55cff2aebe2490a0000000000000000",
+        "name": "Leather Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Leather Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e55cff98daf1e1220000000000000000",
+        "name": "Leather Helm +11+L+Def+10%\/HP+4%",
+        "description": "Leather Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e55cff8e3135210c0000000000000000",
+        "name": "Leather Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Leather Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e55cffb94b7bd0240000000000000000",
+        "name": "Leather Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Leather Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e55cffd6e8524c280000000000000000",
+        "name": "Leather Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Leather Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "055cff9bcf0322860000000000000000",
+        "name": "Leather Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Leather Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "055cff2694c5408a0000000000000000",
+        "name": "Leather Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Leather Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "055cff61ed04e7a20000000000000000",
+        "name": "Leather Armor +11+L+Def+10%\/HP+4%",
+        "description": "Leather Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "055cff3cf05ffc8c0000000000000000",
+        "name": "Leather Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Leather Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "055cff1c9c019ca40000000000000000",
+        "name": "Leather Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Leather Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "055cffc7737b3ba80000000000000000",
+        "name": "Leather Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Leather Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "455cff7d480250860000000000000000",
+        "name": "Leather Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Leather Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "455cff99ff551d8a0000000000000000",
+        "name": "Leather Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Leather Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "455cffd0073a29a20000000000000000",
+        "name": "Leather Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Leather Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "455cff4c20c8ae8c0000000000000000",
+        "name": "Leather Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Leather Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "455cffeda03cb4a40000000000000000",
+        "name": "Leather Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Leather Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "455cff9a133240a80000000000000000",
+        "name": "Leather Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Leather Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "255cfffc778b0a860000000000000000",
+        "name": "Leather Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Leather Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "255cff17fcfb428a0000000000000000",
+        "name": "Leather Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Leather Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "255cffc62f4182a20000000000000000",
+        "name": "Leather Pants +11+L+Def+10%\/HP+4%",
+        "description": "Leather Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "255cffa075c0a98c0000000000000000",
+        "name": "Leather Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Leather Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "255cff808278e7a40000000000000000",
+        "name": "Leather Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Leather Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "255cffec73972ea80000000000000000",
+        "name": "Leather Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Leather Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "655cff35cf7174860000000000000000",
+        "name": "Leather Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Leather Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "655cff13ee48fb8a0000000000000000",
+        "name": "Leather Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Leather Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "655cff875bb616a20000000000000000",
+        "name": "Leather Boots +11+L+Def+10%\/HP+4%",
+        "description": "Leather Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "655cff90e366ea8c0000000000000000",
+        "name": "Leather Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Leather Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "655cff8e987cf1a40000000000000000",
+        "name": "Leather Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Leather Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "655cffe06887a7a80000000000000000",
+        "name": "Leather Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Leather Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "ea5cfff2b552f8060000000000000000",
+        "name": "Vine Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Vine Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "ea5cff4af544cf0a0000000000000000",
+        "name": "Vine Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Vine Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "ea5cff8c87f513220000000000000000",
+        "name": "Vine Helm +11+L+Def+10%\/HP+4%",
+        "description": "Vine Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "ea5cff238c1e910c0000000000000000",
+        "name": "Vine Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Vine Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "ea5cff7b19fed2240000000000000000",
+        "name": "Vine Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Vine Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "ea5cff65fbfa9c280000000000000000",
+        "name": "Vine Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Vine Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0a5cffe83c3b9e860000000000000000",
+        "name": "Vine Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Vine Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "0a5cfff6c7c7ba8a0000000000000000",
+        "name": "Vine Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Vine Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "0a5cff57b2ddb4a20000000000000000",
+        "name": "Vine Armor +11+L+Def+10%\/HP+4%",
+        "description": "Vine Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0a5cffe9441d958c0000000000000000",
+        "name": "Vine Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Vine Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "0a5cff25d1335fa40000000000000000",
+        "name": "Vine Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Vine Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0a5cfff1df617da80000000000000000",
+        "name": "Vine Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Vine Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4a5cff7ef92335860000000000000000",
+        "name": "Vine Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Vine Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "4a5cff6f1b4c558a0000000000000000",
+        "name": "Vine Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Vine Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "4a5cff48bb4435a20000000000000000",
+        "name": "Vine Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Vine Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4a5cffd23a8c308c0000000000000000",
+        "name": "Vine Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Vine Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "4a5cfffb0bf1eca40000000000000000",
+        "name": "Vine Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Vine Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4a5cffb3d9bb76a80000000000000000",
+        "name": "Vine Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Vine Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2a5cffd96d0aa3860000000000000000",
+        "name": "Vine Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Vine Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "2a5cff3bef79ba8a0000000000000000",
+        "name": "Vine Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Vine Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "2a5cff47f137b0a20000000000000000",
+        "name": "Vine Pants +11+L+Def+10%\/HP+4%",
+        "description": "Vine Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2a5cff6493e9b28c0000000000000000",
+        "name": "Vine Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Vine Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "2a5cff4710941ca40000000000000000",
+        "name": "Vine Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Vine Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2a5cff9167f95fa80000000000000000",
+        "name": "Vine Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Vine Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6a5cfff0874739860000000000000000",
+        "name": "Vine Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Vine Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "6a5cffe93e1d8f8a0000000000000000",
+        "name": "Vine Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Vine Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "6a5cff9289accba20000000000000000",
+        "name": "Vine Boots +11+L+Def+10%\/HP+4%",
+        "description": "Vine Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6a5cffcdb2205d8c0000000000000000",
+        "name": "Vine Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Vine Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "6a5cffe33cc198a40000000000000000",
+        "name": "Vine Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Vine Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6a5cff7bc8866da80000000000000000",
+        "name": "Vine Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Vine Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e25cffc4cbf232060000000000000000",
+        "name": "Pad Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Pad Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "e25cff68a8ff340a0000000000000000",
+        "name": "Pad Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Pad Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e25cffba28635d220000000000000000",
+        "name": "Pad Helm +11+L+Def+10%\/HP+4%",
+        "description": "Pad Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e25cff27283f2a0c0000000000000000",
+        "name": "Pad Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Pad Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e25cff42c1818f240000000000000000",
+        "name": "Pad Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Pad Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e25cffab4bfc43280000000000000000",
+        "name": "Pad Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Pad Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "025cff14384b2a860000000000000000",
+        "name": "Pad Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Pad Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "025cff21afd8288a0000000000000000",
+        "name": "Pad Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Pad Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "025cfffbc64549a20000000000000000",
+        "name": "Pad Armor +11+L+Def+10%\/HP+4%",
+        "description": "Pad Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "025cff1b12c8f48c0000000000000000",
+        "name": "Pad Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Pad Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "025cff3b26987da40000000000000000",
+        "name": "Pad Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Pad Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "025cffbdfcef35a80000000000000000",
+        "name": "Pad Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Pad Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "425cffb556fe22860000000000000000",
+        "name": "Pad Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Pad Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "425cff446eafc88a0000000000000000",
+        "name": "Pad Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Pad Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "425cff33dd009da20000000000000000",
+        "name": "Pad Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Pad Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "425cff5c8afeab8c0000000000000000",
+        "name": "Pad Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Pad Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "425cff23ac42d5a40000000000000000",
+        "name": "Pad Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Pad Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "425cffd1967515a80000000000000000",
+        "name": "Pad Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Pad Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "225cff827d2fd3860000000000000000",
+        "name": "Pad Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Pad Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "225cfffeb7a4f38a0000000000000000",
+        "name": "Pad Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Pad Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "225cff4e7b8e51a20000000000000000",
+        "name": "Pad Pants +11+L+Def+10%\/HP+4%",
+        "description": "Pad Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "225cfffba0f8478c0000000000000000",
+        "name": "Pad Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Pad Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "225cff77990870a40000000000000000",
+        "name": "Pad Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Pad Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "225cff10565b47a80000000000000000",
+        "name": "Pad Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Pad Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "625cff36379fdd860000000000000000",
+        "name": "Pad Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Pad Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "625cffe94ea9f68a0000000000000000",
+        "name": "Pad Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Pad Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "625cfff9c9285da20000000000000000",
+        "name": "Pad Boots +11+L+Def+10%\/HP+4%",
+        "description": "Pad Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "625cfff4a41a978c0000000000000000",
+        "name": "Pad Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Pad Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "625cff585751e8a40000000000000000",
+        "name": "Pad Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Pad Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "625cff5424c54ea80000000000000000",
+        "name": "Pad Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Pad Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e65cffd333c728060000000000000000",
+        "name": "Scale Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Scale Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "e65cff8efbccd90a0000000000000000",
+        "name": "Scale Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Scale Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e65cff2fdbbb56220000000000000000",
+        "name": "Scale Helm +11+L+Def+10%\/HP+4%",
+        "description": "Scale Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e65cff592813a10c0000000000000000",
+        "name": "Scale Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Scale Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e65cffe816b4b4240000000000000000",
+        "name": "Scale Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Scale Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e65cff514853ac280000000000000000",
+        "name": "Scale Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Scale Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "065cff71470ed0860000000000000000",
+        "name": "Scale Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Scale Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "065cff35d09e7e8a0000000000000000",
+        "name": "Scale Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Scale Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "065cffdbca0109a20000000000000000",
+        "name": "Scale Armor +11+L+Def+10%\/HP+4%",
+        "description": "Scale Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "065cffca5c171d8c0000000000000000",
+        "name": "Scale Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Scale Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "065cfff88091b5a40000000000000000",
+        "name": "Scale Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Scale Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "065cffc3f21734a80000000000000000",
+        "name": "Scale Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Scale Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "465cffc78342ba860000000000000000",
+        "name": "Scale Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Scale Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "465cff739e52278a0000000000000000",
+        "name": "Scale Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Scale Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "465cffa4de3077a20000000000000000",
+        "name": "Scale Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Scale Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "465cffda3bf6f78c0000000000000000",
+        "name": "Scale Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Scale Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "465cffcacc7cc0a40000000000000000",
+        "name": "Scale Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Scale Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "465cffb5c972a3a80000000000000000",
+        "name": "Scale Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Scale Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "265cffb98586d2860000000000000000",
+        "name": "Scale Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Scale Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "265cff1ddf84ce8a0000000000000000",
+        "name": "Scale Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Scale Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "265cff9bc50b07a20000000000000000",
+        "name": "Scale Pants +11+L+Def+10%\/HP+4%",
+        "description": "Scale Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "265cffb6ab87dc8c0000000000000000",
+        "name": "Scale Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Scale Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "265cff8b9edd39a40000000000000000",
+        "name": "Scale Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Scale Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "265cffa6ff552aa80000000000000000",
+        "name": "Scale Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Scale Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "665cffaeaa8da9860000000000000000",
+        "name": "Scale Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Scale Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "665cff8faaad9a8a0000000000000000",
+        "name": "Scale Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Scale Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "665cff936636a8a20000000000000000",
+        "name": "Scale Boots +11+L+Def+10%\/HP+4%",
+        "description": "Scale Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "665cff6c0a265b8c0000000000000000",
+        "name": "Scale Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Scale Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "665cffa0a397d7a40000000000000000",
+        "name": "Scale Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Scale Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "665cff23ff2cf5a80000000000000000",
+        "name": "Scale Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Scale Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e45cffc9945101060000000000000000",
+        "name": "Bone Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Bone Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "e45cff6defc5260a0000000000000000",
+        "name": "Bone Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bone Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e45cffc078b76a220000000000000000",
+        "name": "Bone Helm +11+L+Def+10%\/HP+4%",
+        "description": "Bone Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e45cff96b956ad0c0000000000000000",
+        "name": "Bone Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bone Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "e45cff306f272c240000000000000000",
+        "name": "Bone Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Bone Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "e45cff33622bde280000000000000000",
+        "name": "Bone Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bone Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "045cffa9abddcb860000000000000000",
+        "name": "Bone Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Bone Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "045cff90951fb78a0000000000000000",
+        "name": "Bone Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bone Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "045cffabc092a1a20000000000000000",
+        "name": "Bone Armor +11+L+Def+10%\/HP+4%",
+        "description": "Bone Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "045cffca2dd0608c0000000000000000",
+        "name": "Bone Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bone Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "045cff995ea963a40000000000000000",
+        "name": "Bone Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Bone Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "045cff6ef86570a80000000000000000",
+        "name": "Bone Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bone Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "445cffa757926b860000000000000000",
+        "name": "Bone Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Bone Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "445cff5eaa7d178a0000000000000000",
+        "name": "Bone Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bone Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "445cff927ff5eba20000000000000000",
+        "name": "Bone Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Bone Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "445cff1ae0b39c8c0000000000000000",
+        "name": "Bone Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bone Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "445cff72c8b3eca40000000000000000",
+        "name": "Bone Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Bone Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "445cff155cc11aa80000000000000000",
+        "name": "Bone Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bone Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "245cffcea39d2e860000000000000000",
+        "name": "Bone Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Bone Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "245cff8af3783e8a0000000000000000",
+        "name": "Bone Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bone Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "245cffe4557deca20000000000000000",
+        "name": "Bone Pants +11+L+Def+10%\/HP+4%",
+        "description": "Bone Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "245cfff29876d28c0000000000000000",
+        "name": "Bone Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bone Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "245cff82a4161ea40000000000000000",
+        "name": "Bone Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Bone Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "245cff1ff5e8cfa80000000000000000",
+        "name": "Bone Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bone Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "645cff1a913d67860000000000000000",
+        "name": "Bone Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Bone Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "645cff90ad7b578a0000000000000000",
+        "name": "Bone Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Bone Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "645cff25d59a93a20000000000000000",
+        "name": "Bone Boots +11+L+Def+10%\/HP+4%",
+        "description": "Bone Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "645cff7c04366e8c0000000000000000",
+        "name": "Bone Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Bone Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "645cff78b9e82ba40000000000000000",
+        "name": "Bone Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Bone Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "645cff21b808d1a80000000000000000",
+        "name": "Bone Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Bone Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "eb5cff4e67a8e2060000000000000000",
+        "name": "Silk Helm +11+L+Def+10%\/Ref+5%",
+        "description": "Silk Helm +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "eb5cffea064cab0a0000000000000000",
+        "name": "Silk Helm +11+L+Def+10%\/DmgDec+4%",
+        "description": "Silk Helm +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "eb5cffc039fea7220000000000000000",
+        "name": "Silk Helm +11+L+Def+10%\/HP+4%",
+        "description": "Silk Helm +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "eb5cffcfe1d7d40c0000000000000000",
+        "name": "Silk Helm +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Silk Helm +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "eb5cff66297d3e240000000000000000",
+        "name": "Silk Helm +11+L+Ref+5%\/HP+4%",
+        "description": "Silk Helm +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "eb5cff805ce879280000000000000000",
+        "name": "Silk Helm +11+L+DmgDec+4%\/HP+4%",
+        "description": "Silk Helm +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0b5cff6935ae71860000000000000000",
+        "name": "Silk Armor +11+L+Def+10%\/Ref+5%",
+        "description": "Silk Armor +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "0b5cff66dd09e38a0000000000000000",
+        "name": "Silk Armor +11+L+Def+10%\/DmgDec+4%",
+        "description": "Silk Armor +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "0b5cff7a99e78aa20000000000000000",
+        "name": "Silk Armor +11+L+Def+10%\/HP+4%",
+        "description": "Silk Armor +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0b5cff201eb4ea8c0000000000000000",
+        "name": "Silk Armor +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Silk Armor +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "0b5cffd51e90c9a40000000000000000",
+        "name": "Silk Armor +11+L+Ref+5%\/HP+4%",
+        "description": "Silk Armor +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "0b5cffe9fe9031a80000000000000000",
+        "name": "Silk Armor +11+L+DmgDec+4%\/HP+4%",
+        "description": "Silk Armor +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4b5cff100309d2860000000000000000",
+        "name": "Silk Gloves +11+L+Def+10%\/Ref+5%",
+        "description": "Silk Gloves +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "4b5cff4fa353828a0000000000000000",
+        "name": "Silk Gloves +11+L+Def+10%\/DmgDec+4%",
+        "description": "Silk Gloves +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "4b5cffa0629e9fa20000000000000000",
+        "name": "Silk Gloves +11+L+Def+10%\/HP+4%",
+        "description": "Silk Gloves +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4b5cffc2494f838c0000000000000000",
+        "name": "Silk Gloves +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Silk Gloves +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "4b5cff4b72af21a40000000000000000",
+        "name": "Silk Gloves +11+L+Ref+5%\/HP+4%",
+        "description": "Silk Gloves +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "4b5cff1bb10e19a80000000000000000",
+        "name": "Silk Gloves +11+L+DmgDec+4%\/HP+4%",
+        "description": "Silk Gloves +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2b5cff8d9aec89860000000000000000",
+        "name": "Silk Pants +11+L+Def+10%\/Ref+5%",
+        "description": "Silk Pants +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "2b5cffb020175a8a0000000000000000",
+        "name": "Silk Pants +11+L+Def+10%\/DmgDec+4%",
+        "description": "Silk Pants +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "2b5cff91c68e6ba20000000000000000",
+        "name": "Silk Pants +11+L+Def+10%\/HP+4%",
+        "description": "Silk Pants +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2b5cff6943ed248c0000000000000000",
+        "name": "Silk Pants +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Silk Pants +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "2b5cff733d7c75a40000000000000000",
+        "name": "Silk Pants +11+L+Ref+5%\/HP+4%",
+        "description": "Silk Pants +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "2b5cff60fa2a24a80000000000000000",
+        "name": "Silk Pants +11+L+DmgDec+4%\/HP+4%",
+        "description": "Silk Pants +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6b5cffa1fc0922860000000000000000",
+        "name": "Silk Boots +11+L+Def+10%\/Ref+5%",
+        "description": "Silk Boots +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "6b5cff19078d248a0000000000000000",
+        "name": "Silk Boots +11+L+Def+10%\/DmgDec+4%",
+        "description": "Silk Boots +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "6b5cfffb50274ca20000000000000000",
+        "name": "Silk Boots +11+L+Def+10%\/HP+4%",
+        "description": "Silk Boots +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6b5cffc150c7538c0000000000000000",
+        "name": "Silk Boots +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Silk Boots +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "6b5cff5cd464d3a40000000000000000",
+        "name": "Silk Boots +11+L+Ref+5%\/HP+4%",
+        "description": "Silk Boots +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "6b5cff52da0f1fa80000000000000000",
+        "name": "Silk Boots +11+L+DmgDec+4%\/HP+4%",
+        "description": "Silk Boots +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c65cff7383d835060000000000000000",
+        "name": "Skull Shield +11+L+Def+10%\/Ref+5%",
+        "description": "Skull Shield +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "c65cff1cb2ae5a0a0000000000000000",
+        "name": "Skull Shield +11+L+Def+10%\/DmgDec+4%",
+        "description": "Skull Shield +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c65cff193208c6220000000000000000",
+        "name": "Skull Shield +11+L+Def+10%\/HP+4%",
+        "description": "Skull Shield +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c65cffcb6b40030c0000000000000000",
+        "name": "Skull Shield +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Skull Shield +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c65cffe7da96fd240000000000000000",
+        "name": "Skull Shield +11+L+Ref+5%\/HP+4%",
+        "description": "Skull Shield +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c65cff1287033e280000000000000000",
+        "name": "Skull Shield +11+L+DmgDec+4%\/HP+4%",
+        "description": "Skull Shield +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c95cff90038291060000000000000000",
+        "name": "Plate Shield +11+L+Def+10%\/Ref+5%",
+        "description": "Plate Shield +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "c95cff7225cda40a0000000000000000",
+        "name": "Plate Shield +11+L+Def+10%\/DmgDec+4%",
+        "description": "Plate Shield +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c95cff9a1d4e41220000000000000000",
+        "name": "Plate Shield +11+L+Def+10%\/HP+4%",
+        "description": "Plate Shield +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c95cffb628a8bc0c0000000000000000",
+        "name": "Plate Shield +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Plate Shield +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c95cffcfec785e240000000000000000",
+        "name": "Plate Shield +11+L+Ref+5%\/HP+4%",
+        "description": "Plate Shield +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c95cff86703035280000000000000000",
+        "name": "Plate Shield +11+L+DmgDec+4%\/HP+4%",
+        "description": "Plate Shield +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c35cffb8743e6d060000000000000000",
+        "name": "Elven Shield +11+L+Def+10%\/Ref+5%",
+        "description": "Elven Shield +11 with Luck and options: Defense success rate +10%, Reflect Damage +5%"
+    },
+    {
+        "hex": "c35cffecea6d600a0000000000000000",
+        "name": "Elven Shield +11+L+Def+10%\/DmgDec+4%",
+        "description": "Elven Shield +11 with Luck and options: Defense success rate +10%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c35cffa8f397ab220000000000000000",
+        "name": "Elven Shield +11+L+Def+10%\/HP+4%",
+        "description": "Elven Shield +11 with Luck and options: Defense success rate +10%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c35cff3b62ace80c0000000000000000",
+        "name": "Elven Shield +11+L+Ref+5%\/DmgDec+4%",
+        "description": "Elven Shield +11 with Luck and options: Reflect Damage +5%, Damage Decrease +4%"
+    },
+    {
+        "hex": "c35cffab819aec240000000000000000",
+        "name": "Elven Shield +11+L+Ref+5%\/HP+4%",
+        "description": "Elven Shield +11 with Luck and options: Reflect Damage +5%, Increase Max HP +4%"
+    },
+    {
+        "hex": "c35cff78e3601b280000000000000000",
+        "name": "Elven Shield +11+L+DmgDec+4%\/HP+4%",
+        "description": "Elven Shield +11 with Luck and options: Damage Decrease +4%, Increase Max HP +4%"
+    }
+]

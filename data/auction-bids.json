@@ -1,0 +1,464 @@
+[
+    {
+        "id": "696f9def08a66",
+        "auctionId": "auction_696f98f9ab93f",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 10:23:27"
+    },
+    {
+        "id": "696f9e82edd5d",
+        "auctionId": "auction_696f98f9ab93f",
+        "account": "admin",
+        "bidAmount": 500,
+        "bidTime": "2026-01-20 10:25:54"
+    },
+    {
+        "id": "696fa10f08185",
+        "auctionId": "auction_696f9f76efc5b",
+        "account": "admin",
+        "bidAmount": 200,
+        "bidTime": "2026-01-20 10:36:47"
+    },
+    {
+        "id": "696fa11be7e62",
+        "auctionId": "auction_696f9f76efc5b",
+        "account": "admin",
+        "bidAmount": 691,
+        "bidTime": "2026-01-20 10:36:59"
+    },
+    {
+        "id": "696fa2086b831",
+        "auctionId": "auction_696fa136a4e95",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 10:40:56"
+    },
+    {
+        "id": "696fa22319b54",
+        "auctionId": "auction_696fa136a4e95",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 10:41:23"
+    },
+    {
+        "id": "696fa2ea0f28f",
+        "auctionId": "auction_696fa136a4e95",
+        "account": "admin",
+        "bidAmount": 5000,
+        "bidTime": "2026-01-20 10:44:42"
+    },
+    {
+        "id": "696fa3e469fb7",
+        "auctionId": "auction_696fa136a4e95",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 10:48:52"
+    },
+    {
+        "id": "696fa5ac1b9e7",
+        "auctionId": "auction_696fa4cae17cf",
+        "account": "admin",
+        "bidAmount": 100,
+        "bidTime": "2026-01-20 10:56:28"
+    },
+    {
+        "id": "696fa68267b73",
+        "auctionId": "auction_696fa5b726df4",
+        "account": "admin",
+        "bidAmount": 500,
+        "bidTime": "2026-01-20 11:00:02"
+    },
+    {
+        "id": "696fa7d5e9e5a",
+        "auctionId": "auction_696fa68db3def",
+        "account": "admin",
+        "bidAmount": 500,
+        "bidTime": "2026-01-20 11:05:41"
+    },
+    {
+        "id": "696fa8c570509",
+        "auctionId": "auction_696fa7e1162f5",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 11:09:41"
+    },
+    {
+        "id": "696faa1359a44",
+        "auctionId": "auction_696faa0e07bd3",
+        "account": "admin",
+        "bidAmount": 500,
+        "bidTime": "2026-01-20 18:15:15"
+    },
+    {
+        "id": "696fad2ac07ff",
+        "auctionId": "auction_696faa4c38453",
+        "account": "admin",
+        "bidAmount": 1000,
+        "bidTime": "2026-01-20 18:28:26"
+    },
+    {
+        "id": "696faeb034554",
+        "auctionId": "auction_696faa4c38453",
+        "account": "Phoenix",
+        "bidAmount": 3000,
+        "bidTime": "2026-01-20 18:34:56"
+    },
+    {
+        "id": "696faeb889ffc",
+        "auctionId": "auction_696faa4c38453",
+        "account": "Phoenix",
+        "bidAmount": 1000,
+        "bidTime": "2026-01-20 18:35:04"
+    },
+    {
+        "id": "696fd2b0b8acb",
+        "auctionId": "auction_696fd0fa25180",
+        "account": "Phoenix",
+        "bidAmount": 1050,
+        "bidTime": "2026-01-20 21:08:32"
+    },
+    {
+        "id": "696fd4a89ca1b",
+        "auctionId": "auction_696fd2c935dcf",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 21:16:56"
+    },
+    {
+        "id": "696fd4b2bae78",
+        "auctionId": "auction_696fd2c935dcf",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:17:06"
+    },
+    {
+        "id": "696fd536cd859",
+        "auctionId": "auction_696fd52d323c2",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:19:18"
+    },
+    {
+        "id": "696fd546a996b",
+        "auctionId": "auction_696fd52d323c2",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 21:19:34"
+    },
+    {
+        "id": "696fd59f18f9b",
+        "auctionId": "auction_696fd557114c6",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:21:03"
+    },
+    {
+        "id": "696fd5a4c310c",
+        "auctionId": "auction_696fd557114c6",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 21:21:08"
+    },
+    {
+        "id": "696fd679df03a",
+        "auctionId": "auction_696fd5c972688",
+        "account": "Phoenix",
+        "bidAmount": 100,
+        "bidTime": "2026-01-20 21:24:41"
+    },
+    {
+        "id": "696fd7ceb8ac4",
+        "auctionId": "auction_696fd78842468",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:30:22"
+    },
+    {
+        "id": "696fdb1eede79",
+        "auctionId": "auction_696fd8c6da89e",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:44:30"
+    },
+    {
+        "id": "696fdd5d8991a",
+        "auctionId": "auction_696fdb3f9b5c6",
+        "account": "Phoenix",
+        "bidAmount": 500,
+        "bidTime": "2026-01-20 21:54:05"
+    },
+    {
+        "id": "696fde72e7d63",
+        "auctionId": "auction_696fde422f9d9",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 21:58:42"
+    },
+    {
+        "id": "696fdfa3566d1",
+        "auctionId": "auction_696fdf741025b",
+        "account": "Phoenix",
+        "bidAmount": 150,
+        "bidTime": "2026-01-20 22:03:47"
+    },
+    {
+        "id": "696fe0d0d2c72",
+        "auctionId": "auction_696fe0ca527d8",
+        "account": "Phoenix",
+        "bidAmount": 100,
+        "bidTime": "2026-01-20 22:08:48"
+    },
+    {
+        "id": "696fe2403a2b7",
+        "auctionId": "auction_696fe18d4fd40",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 22:14:56"
+    },
+    {
+        "id": "696fe55277e89",
+        "auctionId": "auction_696fe435b0cf5",
+        "account": "admin",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 22:28:02"
+    },
+    {
+        "id": "696fe5a13c8bb",
+        "auctionId": "auction_696fe435b0cf5",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-20 22:29:21"
+    },
+    {
+        "id": "696fe80db2580",
+        "auctionId": "auction_696fe435b0cf5",
+        "account": "Nafta",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 22:39:41"
+    },
+    {
+        "id": "696ff1f318878",
+        "auctionId": "auction_696fe435b0cf5",
+        "account": "admin1",
+        "bidAmount": 10,
+        "bidTime": "2026-01-20 23:21:55"
+    },
+    {
+        "id": "69700074e8f05",
+        "auctionId": "auction_6970006ad49a5",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 00:23:48"
+    },
+    {
+        "id": "697002b4df46a",
+        "auctionId": "auction_697002566ea30",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 00:33:24"
+    },
+    {
+        "id": "69700325f22cd",
+        "auctionId": "auction_697002ed19d29",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 00:35:17"
+    },
+    {
+        "id": "6970043a782de",
+        "auctionId": "auction_697003e6790e1",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 00:39:54"
+    },
+    {
+        "id": "6970051bf10f9",
+        "auctionId": "auction_6970044e601f1",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 00:43:39"
+    },
+    {
+        "id": "6970054db8f05",
+        "auctionId": "auction_6970044e601f1",
+        "account": "Boyanov",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 00:44:29"
+    },
+    {
+        "id": "6970069b2b7a6",
+        "auctionId": "auction_69700651bc049",
+        "account": "admin",
+        "bidAmount": 3000,
+        "bidTime": "2026-01-21 00:50:03"
+    },
+    {
+        "id": "69708d5ced9ff",
+        "auctionId": "auction_69708d330047e",
+        "account": "Phoenix",
+        "bidAmount": 500,
+        "bidTime": "2026-01-21 10:25:00"
+    },
+    {
+        "id": "69709007a1d4d",
+        "auctionId": "auction_69708fd9a3afa",
+        "account": "Phoenix",
+        "bidAmount": 500,
+        "bidTime": "2026-01-21 10:36:23"
+    },
+    {
+        "id": "69709a1c78453",
+        "auctionId": "auction_697093306a805",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 11:19:24"
+    },
+    {
+        "id": "69709b69dd89a",
+        "auctionId": "auction_69709a4770195",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 11:24:57"
+    },
+    {
+        "id": "69709cf897e6b",
+        "auctionId": "auction_69709bc91d139",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 11:31:36"
+    },
+    {
+        "id": "69709e108079b",
+        "auctionId": "auction_69709d174613a",
+        "account": "Phoenix",
+        "bidAmount": 20,
+        "bidTime": "2026-01-21 11:36:16"
+    },
+    {
+        "id": "6970a5b55c062",
+        "auctionId": "auction_69709e39918eb",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 12:08:53"
+    },
+    {
+        "id": "6970ae433d062",
+        "auctionId": "auction_6970a5e007962",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 12:45:23"
+    },
+    {
+        "id": "6970b1101643c",
+        "auctionId": "auction_6970b0d447321",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 12:57:20"
+    },
+    {
+        "id": "6970b4a615603",
+        "auctionId": "auction_6970b47852ffb",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 13:12:38"
+    },
+    {
+        "id": "6970b9a57c045",
+        "auctionId": "auction_6970b53e40603",
+        "account": "Phoenix",
+        "bidAmount": 100,
+        "bidTime": "2026-01-21 13:33:57"
+    },
+    {
+        "id": "6970bd0002ed3",
+        "auctionId": "auction_6970b9ba3368b",
+        "account": "Phoenix",
+        "bidAmount": 50,
+        "bidTime": "2026-01-21 13:48:16"
+    },
+    {
+        "id": "6970bd3c1806d",
+        "auctionId": "auction_6970bd122f673",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 13:49:16"
+    },
+    {
+        "id": "6970c1a8650b9",
+        "auctionId": "auction_6970bd463a4ec",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 14:08:08"
+    },
+    {
+        "id": "6970c25c347b3",
+        "auctionId": "auction_6970c1b8875ca",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 14:11:08"
+    },
+    {
+        "id": "6970c2d17dc67",
+        "auctionId": "auction_6970c266e1150",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 14:13:05"
+    },
+    {
+        "id": "6970c3d3a3c6c",
+        "auctionId": "auction_6970c2de10924",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 14:17:23"
+    },
+    {
+        "id": "6970c3f40135f",
+        "auctionId": "auction_6970c3e12b05e",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 14:17:56"
+    },
+    {
+        "id": "6970d9de8ca19",
+        "auctionId": "auction_6970d9bf204b1",
+        "account": "Phoenix",
+        "bidAmount": 5,
+        "bidTime": "2026-01-21 15:51:26"
+    },
+    {
+        "id": "6970db71c634f",
+        "auctionId": "auction_6970db1e616cf",
+        "account": "Phoenix",
+        "bidAmount": 5,
+        "bidTime": "2026-01-21 15:58:09"
+    },
+    {
+        "id": "6970dec5d6352",
+        "auctionId": "auction_6970de94e6c10",
+        "account": "Phoenix",
+        "bidAmount": 5,
+        "bidTime": "2026-01-21 16:12:21"
+    },
+    {
+        "id": "6970e6d975348",
+        "auctionId": "auction_6970df31adf5c",
+        "account": "Phoenix",
+        "bidAmount": 5,
+        "bidTime": "2026-01-21 16:46:49"
+    },
+    {
+        "id": "6970e7201d767",
+        "auctionId": "auction_6970df31adf5c",
+        "account": "admin",
+        "bidAmount": 5,
+        "bidTime": "2026-01-21 16:48:00"
+    },
+    {
+        "id": "6970e72fc6ed1",
+        "auctionId": "auction_6970df31adf5c",
+        "account": "Phoenix",
+        "bidAmount": 10,
+        "bidTime": "2026-01-21 16:48:15"
+    }
+]

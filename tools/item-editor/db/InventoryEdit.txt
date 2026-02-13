@@ -1,0 +1,1653 @@
+Use MuOnline;
+	
+CREATE TABLE [dbo].[InventoryEdit] ([uid] [int] IDENTITY (1, 1) NOT NULL ,[id] [int] NOT NULL ,[type] [int] NOT NULL ,[ex_type] [int] NOT NULL ,[name] [varchar] (51) COLLATE Modern_Spanish_CI_AS NOT NULL ,[credits] [int] NOT NULL ,[X] [int] NULL ,[Y] [int] NULL ,[str] [int] NULL ,[agi] [int] NULL ,[nrg] [int] NULL ,[cmd] [int] NULL ,[luck] [int] NULL ,[skill] [int] NULL ,[hasLevel] [int] NULL ,[default_durability] [int] NULL ,[hasOption] [int] NOT NULL ,[optionType] [int] NOT NULL ,[category] [int] default 14,[stickLevel] [int] default 0,[maxitop] [int] default 0,[maxitlv] [int] default 0,[maxitxl] [int] default 0,[cansellitem] [int] default 1,[class] [int] default 0,[groupid] [int] default 0) ON [PRIMARY];
+ALTER TABLE [dbo].[InventoryEdit] WITH NOCHECK ADD CONSTRAINT [PK_InventoryEdit_1] PRIMARY KEY  CLUSTERED ([uid]) ON [PRIMARY];
+
+DELETE FROM [InventoryEdit];
+
+
+/* Kris */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Kris',6,1,2,0,0,40,40,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Short SwordSword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Short Sword',3,1,3,0,0,60,0,1,0,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Rapier */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Rapier',9,1,3,0,0,50,40,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Katana */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Katana',16,1,3,0,0,80,40,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Sword of Assassin */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Sword of Assassin',12,1,3,0,0,60,40,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Blade',32,1,3,0,0,80,50,1,1,1,2,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Gladius */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Gladius',20,1,3,0,0,110,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Falchion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Falchion',24,1,3,0,0,120,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Serpent Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Serpent Sword',30,1,3,0,0,130,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Sword of Salamander */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Sword of Salamander',32,2,3,0,0,103,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Light Saber */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Light Saber',40,2,4,0,0,80,60,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Legendary Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Legendary Sword',44,2,3,0,0,120,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Heliacal Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Heliacal Sword',56,2,3,0,0,140,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Double Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Double Blade',48,1,3,0,0,70,70,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Lighting Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Lighting Sword',59,1,3,0,0,90,50,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Giant Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Giant Sword',52,2,3,0,0,140,0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Sword of Destruction */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Sword of Destruction',82,1,4,0,0,160,60,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Dark Breaker */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Breaker',104,2,4,0,0,180,50,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Thunder Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Thunder Blade',105,2,3,0,0,180,50,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Divine Sword of ArchAngel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Sword of ArchAngel',86,1,4,0,0,140,50,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Knight Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Knight Blade',140,1,4,0,0,116,38,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Black Reign Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Black Reign Blade',140,2,4,0,0,116,53,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Bone Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Bone Blade',147,1,4,0,0,100,35,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Explosion Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Explosion Blade',147,2,4,0,0,98,48,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Day Braker */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Day Braker',130,2,4,0,0,144,26,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Harbringer */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Harbringer',130,2,4,0,0,136,57,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Flamberge */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Flamberge ',130,2,4,0,0,136,57,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Sword Bracker */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Sword Bracker ',130,2,4,0,0,136,57,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Imperial Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Imperial Sword ',130,2,4,0,0,136,57,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Rune Blade */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Rune Blade',100,2,4,0,0,135,62,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0);
+
+/* Small Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Small Axe',1,1,3,1,0,50,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Hand Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Hand Axe',4,1,3,1,0,70,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Double Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Double Axe',14,1,3,1,0,90,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Tomahawk */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Tomahawk',18,1,3,1,0,100,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Elven Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Elven Axe',26,1,3,1,0,50,70,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Battle Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Battle Axe',30,2,3,1,0,120,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Nikea Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Nikea Axe',34,2,3,1,0,130,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Larkan Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Larkan Axe',46,2,3,1,0,140,0,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Cresent Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Cresent Axe',54,2,3,1,0,100,40,1,1,1,1,0,0,1,0,1,0,0,0,0,1,0);
+
+/* Mace */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Mace',7,1,3,2,0,100,0,1,0,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Morning Star */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Morning Star',13,1,3,2,0,100,0,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Flail */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Flail',22,1,3,2,0,80,50,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Great Hammer */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Great Hammer',38,2,3,2,0,150,0,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Crystal Morning Star */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Crystal Morning Star',66,2,3,2,0,130,0,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Crystal Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Crystal Sword',72,2,4,2,0,130,70,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Chaos Dragon Axe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Chaos Dragon Axe',75,2,4,2,0,140,50,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Elemental Mace */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Elemental Mace',90,1,3,2,0,15,42,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Battle Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Battle Scepter',54,1,3,2,0,80,17,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Master Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Master Scepter',72,1,3,2,0,87,18,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Great Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Great Scepter',82,1,4,2,0,100,21,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Lord Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Lord Scepter',98,1,4,2,0,105,23,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Great Lord Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Great Lord Scepter',140,1,4,2,0,90,20,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Scepter of Archangel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Scepter of Archangel',120,1,4,2,0,75,16,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Solay Scepter */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Solay Scepter',146,1,4,2,0,80,15,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Scepter of Light */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Scepter of Light',180,1,4,2,0,108,22,1,1,1,1,0,0,1,0,2,0,0,0,0,1,0);
+
+/* Light Spear */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Light Spear',42,2,4,3,0,60,70,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Spear */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Spear',23,2,4,3,0,70,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Dragon Lance */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Dragon Lance',15,2,4,3,0,70,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Giant Trident */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Giant Trident',29,2,4,3,0,90,30,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Serpent Spear */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Serpent Spear',46,2,4,3,0,90,30,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Double Poleaxe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Double Poleaxe',13,2,4,3,0,70,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Halberd */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Halberd',19,2,4,3,0,70,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Berdysh */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Berdysh',37,2,4,3,0,80,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Great Scythe */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Great Scythe',54,2,4,3,0,90,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Bill of Balrog */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Bill of Balrog',63,2,4,3,0,80,50,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Dragon Spear */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Dragon Spear',92,2,4,3,0,170,60,1,1,1,1,0,0,1,0,3,0,0,0,0,1,0);
+
+/* Short Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Short Bow',2,2,3,4,0,20,80,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Bow',8,2,3,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Elven Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Elven Bow',16,2,3,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Battle Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Battle Bow',26,2,3,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Tiger Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Tiger Bow',40,2,4,4,0,30,100,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Silver Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Silver Bow',56,2,4,4,0,30,100,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Chaos Nature Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Chaos Nature Bow',75,2,4,4,0,40,150,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Bolt */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Bolt',0,1,1,4,0,0,0,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Crossbow',4,2,2,4,0,20,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Golden Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Golden Crossbow',12,2,2,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Arquebus */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Arquebus',20,2,2,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Light Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Light Crossbow',32,2,3,4,0,30,90,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Serpent Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Serpent Crossbow',48,2,3,4,0,30,100,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Bluewing Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Bluewing Crossbow',68,2,3,4,0,40,110,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Aquagold Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Aquagold Crossbow',72,2,3,4,0,50,130,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Arrow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Arrow',0,1,1,4,0,0,0,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Saint Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Saint Crossbow',84,2,4,4,0,50,160,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Celestial Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Celestial Bow',92,2,4,4,0,54,198,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Crossbow of Archangel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Crossbow of Archangel',100,2,3,4,0,40,110,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Great Reign Crossbow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Great Reign Crossbow',100,2,3,4,0,61,285,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Arrow Viper Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Arrow Viper Bow',135,2,4,4,0,52,245,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Sylph Wind Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Sylph Wind Bow',147,2,4,4,0,46,210,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Emerald Bow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Emerald Bow',142,2,4,4,0,60,265,1,1,1,1,0,0,1,0,4,0,0,0,0,1,0);
+
+/* Skull Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Skull Staff',6,1,3,5,0,40,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Angelic Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Angelic Staff',18,2,3,5,0,50,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Serpent Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Serpent Staff',30,2,3,5,0,50,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Thunder Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Thunder Staff',42,2,4,5,0,40,10,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Gorgon Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Gorgon Staff',52,2,4,5,0,50,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Legendary Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Legendary Staff',59,1,4,5,0,50,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Staff of Resurrection */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Staff of Resurrection',70,1,4,5,0,60,10,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Chaos Lighting Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Chaos Lighting Staff',75,2,4,5,0,60,10,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Staff of Destruction */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Staff of Destruction',90,2,4,5,0,60,10,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Dragon Soul Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Dragon Soul Staff',100,1,4,5,0,52,16,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Staff of Archangel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Staff of Archangel',104,1,4,5,0,36,4,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Staff of Kundun */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Staff of Kundun',140,1,4,5,0,45,16,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Grand Viper Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Grand Viper Staff',160,1,4,5,0,0,0,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Platina Wing Staff */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Platina Wing Staff',130,1,4,5,0,50,16,1,0,1,1,0,0,1,0,5,0,0,0,0,1,0);
+
+/* Small Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Small Shield',3,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Horn Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Horn Shield',9,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Kite Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Kite Shield',12,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Elven Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Elven Shield',21,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Buckler */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Buckler',6,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Dragon Slayer Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Dragon Slayer Shield',35,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Skull Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Skull Shield',15,2,2,6,1,0,0,1,1,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Spiked Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Spiked Shield',30,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Tower Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Tower Shield',40,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Plate Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Shield',25,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Large Round Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Large Round Shield',18,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Serpent Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Serpent Shield',45,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Legendary Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Legendary Shield',48,2,3,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Bronze Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Bronze Shield',54,2,2,6,1,0,0,1,1,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Dragon Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Dragon Shield',60,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Grand Soul Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Grand Soul Shield',74,2,3,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Elemental Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Elemental Shield',66,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* CrimsonGlory */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'CrimsonGlory ',66,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Salamander Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Salamander Shield ',66,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Frost Barrier */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Frost Barrier ',66,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+/* Guardian Shield */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Guardian Shield ',66,2,2,6,1,0,0,1,0,1,1,0,0,1,2,6,0,0,0,0,1,0);
+
+
+/* Bronze Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Bronze Helm',16,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dragon Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Dragon Helm',57,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Pad Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Pad Helm',5,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Legendary Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Legendary Helm',50,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Bone Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Bone Helm',18,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Leather Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Leather Helm',6,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Scale Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scale Helm',26,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Sphinx Mask */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Sphinx Mask',32,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Brass Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Brass Helm',36,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Plate Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Helm',46,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Vine Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Vine Helm',6,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Silk Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silk Helm',16,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Wind Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Wind Helm',28,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Spirit Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Spirit Helm',40,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Guardian Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Guardian Helm',53,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Black Dragon Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Black Dragon Helm',82,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dark Phoenix Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Phoenix Helm',92,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Grand Soul Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Grand Soul Helm',81,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Divine Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Helm',85,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Great Dragon Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Great Dragon Helm',104,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dark Soul Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Dark Soul Helm',110,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Red Spirit Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Red Spirit Helm',93,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Light Plate Mask */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Light Plate Mask',46,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Adamantine Mask */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Adamantine Mask',66,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dark Steel Mask */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Dark Steel Mask',86,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dark Master Mask */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Dark Master Mask',106,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Dragon Knight Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Dragon Knight Helm',130,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Venom Mist Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Venom Mist Helm',126,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Sylpid Ray Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Sylpid Ray Helm',126,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Sunlight Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Sunlight Helm',130,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Gorgon Plate Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Gorgon Plate Helm',130,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Onyx Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Onyx Helm',130,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Emerald Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Emerald Helm',130,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Bronze Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Bronze Armor',18,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dragon Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Dragon Armor',59,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Pad Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Pad Armor',10,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Legendary Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Legendary Armor',56,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Bone Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Bone Armor',22,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Leather Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Leather Armor',10,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Scale Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scale Armor',28,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Sphinx Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Sphinx Armor',38,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Brass Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Brass Armor',38,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Plate Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Armor',48,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Vine Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Vine Armor',10,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Silk Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silk Armor',20,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Wind Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Wind Armor',32,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Spirit Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Spirit Armor',44,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Guardian Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Guardian Armor',57,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Storm Crow Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Storm Crow Armor',80,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Black Dragon Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Black Dragon Armor',90,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dark Phoenix Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Phoenix Armor',100,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Grand Soul Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Grand Soul Armor',91,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Divine Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Armor',92,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Thunder Hawk Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Thunder Hawk Armor',107,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Great Dragon Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Great Dragon Armor',126,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dark Soul Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Dark Soul Armor',122,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Huricane Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Huricane Armor',128,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Red Sprit Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Red Sprit Armor',109,2,2,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Light Plate Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Light Plate Armor',62,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Adamantine Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Adamantine Armor',78,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dark Steel Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Dark Steel Armor',96,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dark Master Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Dark Master Armor',117,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Dragon Knight Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Dragon Knight Armor',140,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Venom Mist Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Venom Mist Armor',146,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Sylpid Ray Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Sylpid Ray Armor',146,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Volcano Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Volcano Armor',147,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Sunlight Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Sunlight Armor',147,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Gorgon Plate Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Gorgon Plate Armor',130,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Onyx Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Onyx Armor',130,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Emerald Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Emerald Armor',130,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Bronze Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Bronze Pants',15,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dragon Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Dragon Pants',55,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Pad Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Pad Pants',8,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Legendary Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Legendary Pants',53,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Bone Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Bone Pants',20,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Leather Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Leather Pants',8,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Scale Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scale Pants',25,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Sphinx Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Sphinx Pants',34,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Brass Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Brass Pants',35,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Plate Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Pants',45,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Vine Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Vine Pants',8,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Silk Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silk Pants',18,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Wind Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Wind Pants',30,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Spirit Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Spirit Pants',42,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Guardian Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Guardian Pants',54,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Storm Crow Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Storm Crow Pants',74,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Black Dragon Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Black Dragon Pants',84,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dark Phoenix Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Phoenix Pants',96,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Grand Soul Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Grand Soul Pants',86,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Divine Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Pants',88,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Thunder Hawk Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Thunder Hawk Pants',99,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Great Dragon Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Great Dragon Pants',113,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dark Soul Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Dark Soul Pants',117,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Huricane Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Huricane Pants',122,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Red Spirit Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Red Spirit Pants',100,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Light Plate Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Light Plate Pants',50,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Adamantine Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Adamantine Pants',70,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dark Steel Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Dark Steel Pants',92,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dark Master Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Dark Master Pants',110,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Dragon Knight Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Dragon Knight Pants',134,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Venom Mist Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Venom Mist Pants',135,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Sylpid Ray Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Sylpid Ray Pants',135,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Volcano Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Volcano Pants',135,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Sunlight Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Sunlight Pants',140,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Gorgon Plate Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Gorgon Plate Pants',130,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Onyx Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Onyx Pants',130,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Emerald Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Emerald Pants',130,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Bronze Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Bronze Gloves',13,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dragon Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Dragon Gloves',52,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Legendary Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Legendary Gloves',44,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Pad Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Pad Gloves',3,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Bone Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Bone Gloves',14,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Leather Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Leather Gloves',4,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Scale Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scale Gloves',22,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Sphinx Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Sphinx Gloves',28,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Brass Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Brass Gloves',32,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Plate Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Gloves',42,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Storm Crow Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Storm Crow Gloves',70,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Black Dragon Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Black Dragon Gloves',76,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dark Phoenix Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Phoenix Gloves',86,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Grand Soul Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Grand Soul Gloves',70,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Vine Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Vine Gloves',4,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Silk Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silk Gloves',14,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Wind Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Wind Gloves',26,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Spirit Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Spirit Gloves',38,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Guardian Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Guardian Gloves',50,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Divine Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Gloves',72,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Thunder Hawk Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Thunder Hawk Gloves',89,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Great Dragon Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Great Dragon Gloves',94,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dark Soul Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Dark Soul Gloves',87,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Hurricane Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Hurricane Gloves',102,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Red Spirit Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Red Spirit Gloves',84,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Light Plate Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Light Plate Gloves',42,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Adamantine Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Adamantine Gloves',57,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dark Steel Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Dark Steel Gloves',75,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dark Master Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Dark Master Gloves',89,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Dragon Knight Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Dragon Knight Gloves',114,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Venom Mist Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Venom Mist Gloves',111,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Sylpid Ray Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Sylpid Ray Gloves',111,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Volcano Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Volcano Gloves',127,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Sunlight Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Sunlight Gloves',110,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Gorgon Plate Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Gorgon Plate Gloves',130,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Onyx Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Onyx Gloves',130,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Emerald Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Emerald Gloves',130,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Bronze Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Bronze Boots',12,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dragon Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Dragon Boots',54,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Pad Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Pad Boots',4,2,2,11,3,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Legendary Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Legendary Boots',46,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Bone Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Bone Boots',16,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Leather Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Leather Boots',5,2,2,11,3,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Scale Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scale Boots',22,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Sphinx Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Sphinx Boots',30,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Brass Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Brass Boots',32,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Plate Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Plate Boots',42,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Vine Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Vine Boots',5,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Silk Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silk Boots',15,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Wind Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Wind Boots',27,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Spirit Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Spirit Boots',40,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Guardian Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Guardian Boots',52,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Storm Crow Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Storm Crow Boots',72,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Black Dragon Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Black Dragon Boots',78,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dark Phoenix Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Dark Phoenix Boots',93,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Grand Soul Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Grand Soul Boots',76,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Divine Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Divine Boots',81,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Thunder Hawk Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Thunder Hawk Boots',92,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Great Dragon Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Great Dragon Boots',98,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dark Soul Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Dark Soul Boots',95,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Huricane Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Huricane Boots',110,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Red Spirit Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Red Spirit Boots',87,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Light Plate Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Light Plate Boots',45,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Adamantine Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Adamantine Boots',60,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dark Steel Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Dark Steel Boots',83,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dark Master Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Dark Master Boots',95,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Dragon Knight Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Dragon Knight Boots',119,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Venom Mist Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Venom Mist Boots',119,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Sylpid Ray Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Sylpid Ray Boots',119,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Volcano Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Volcano Boots',131,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Sunlight Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Sunlight Boots',121,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Gorgon Plate Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Gorgon Plate Boots',130,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Onyx Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Onyx Boots',130,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Emerald Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Emerald Boots',130,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Guardian Angel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Guardian Angel',23,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Imp */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Imp',5,1,1,12,-1,0,0,0,0,0,255,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Horn of Uniria */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Horn of Uniria',25,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Horn of Dinorant */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Horn of Dinorant',80,1,1,12,-1,0,0,0,0,0,255,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Dark Horse */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Dark Horse',218,1,1,12,-1,0,0,0,0,0,255,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Dark Raven */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Dark Raven',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Contract(Summon) */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Contract(Summon)',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Ring of Ice */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Ring of Ice',20,1,1,12,1,0,2,0,0,0,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Ring of Poison */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Ring of Poison',17,1,1,12,1,0,4,0,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Skeleton Disguise Ring */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Skeleton Disguise Ring',1,1,1,12,-1,0,0,0,0,0,255,0,0,0,0,12,2,0,0,0,1,0);
+
+/* Guardian/Life Stone */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Guardian/Life Stone',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Pendant of Lighting */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Pendant of Lighting',21,1,1,12,0,0,3,0,0,0,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Pendant of Fire */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Pendant of Fire',13,1,1,12,0,0,1,0,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Fruits */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Fruits',0,1,1,12,1,0,0,0,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Scroll of Archangel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Scroll of Archangel',0,1,2,12,1,0,0,1,0,1,1,0,0,1,0,15,0,0,0,0,1,0);
+
+/* Blood Bone */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Blood Bone',0,1,2,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Invisibility Cloak */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Invisibility Cloak',0,2,2,12,-1,0,0,0,0,1,1,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Absolute Weapon of Archangel */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Absolute Weapon of Archangel',0,1,2,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Wizards Ring */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Wizards Ring',0,1,1,12,1,0,0,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Ring of Fire */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Ring of Fire',30,1,1,12,1,0,3,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Ring of Earth */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Ring of Earth',38,1,1,12,1,0,1,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Ring of Wind */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Ring of Wind',44,1,1,12,1,0,2,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Ring of Magic */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Ring of Magic',47,1,1,12,1,0,0,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Pendant of Ice */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Pendant of Ice',34,1,1,12,0,0,1,0,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Pendant of Wind */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Pendant of Wind',42,1,1,12,0,0,2,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Pendant of Water */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (27,'Pendant of Water',46,1,1,12,0,1,4,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Pendant of Ability */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Pendant of Ability',50,1,1,12,0,0,0,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Armor of Guardman */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Armor of Guardman',0,2,2,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Cape of Lord */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Cape of Lord',180,2,3,12,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Spirit */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Spirit',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Splinter of Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Splinter of Armor',0,1,1,12,-1,0,0,0,0,0,1,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Bless of Guardian */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Bless of Guardian',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Claw of Beast */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Claw of Beast',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Piece of Horn */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Piece of Horn',0,1,1,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Broken Horn */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Broken Horn',0,2,2,12,1,0,0,1,0,1,1,0,0,1,0,12,0,0,0,0,1,0);
+
+/* Horn of Fenrir */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Horn of Fenrir',450,2,2,12,-1,0,0,0,0,0,255,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Ring Of Moonlight */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Ring Of Moonlight',0,1,1,12,1,0,0,1,0,1,1,0,0,1,1,12,0,0,0,0,1,0);
+
+/* Apple */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Apple',5,1,1,13,0,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Small Healing Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Small Healing Potion',10,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Healing Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Healing Potion',20,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Large Healing Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Large Healing Potion',30,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Small Mana Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Small Mana Potion',10,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Mana Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Mana Potion',20,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Large Mana Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Large Mana Potion',30,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Siege Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Siege Potion',30,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Antidote */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Antidote',10,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Ale */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Ale',30,1,2,13,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Town Portal Scrol */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Town Portal Scrol',30,1,2,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Box of Luck */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box of Luck',25,1,1,13,-1,0,0,0,0,0,0,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Zen */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Zen',9,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel of Bless */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Jewel of Bless',15,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Lochs feather */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Lochs feather',75,1,2,12,-1,0,0,0,0,0,1,0,0,0,0,14,0,0,0,0,1,0);
+
+/* Zen */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Zen',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel of Life */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Jewel of Life',20,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Remedy of Love */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (20,'Remedy of Love',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Rena */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Rena',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel of Creation */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Jewel of Creation',1,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Scroll of the Emperor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Scroll of the Emperor',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Broken Sword */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Broken Sword',1,1,2,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Tear of Elf */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (25,'Tear of Elf',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Soul Shard of Wizard */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Soul Shard of Wizard',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Lost Map */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (28,'Lost Map',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Symbol of Kundun */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (29,'Symbol of Kundun',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel of Guardian */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Jewel of Guardian',75,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Pink chocolate box */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (32,'Pink chocolate box',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Deep-red chocolate box */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (33,'Deep-red chocolate box',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Box with Green Onion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (34,'Box with Green Onion',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Small SD Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Small SD Potion',50,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Medium SD Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Medium SD Potion',80,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Big SD Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Big SD Potion',100,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Small AG Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Small AG Potion',20,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Medium AG Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (39,'Medium AG Potion',40,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Big AG Potion */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (40,'Big AG Potion',60,1,1,13,-1,0,0,0,0,0,255,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Application three */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (41,'Application three',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Junior smelting */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (42,'Junior smelting',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Upper grade smelting */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (43,'Upper grade smelting',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Wings of Elf */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Wings of Elf',45,3,2,14,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Heaven */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Wings of Heaven',45,5,3,14,2,0,1,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Satan */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Wings of Satan',45,5,2,14,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Spirits */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Wings of Spirits',150,5,3,14,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Soul */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Wings of Soul',150,5,3,14,2,0,2,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Dragon */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Wings of Dragon',150,3,3,14,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Wings of Darkness */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Wings of Darkness',150,4,2,14,2,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Orb of Twisting Slash */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Orb of Twisting Slash',47,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Healing Orb */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Healing Orb',8,1,1,14,-1,800,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Greater Fortitude */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Orb of Greater Fortitude',60,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Greater Damage */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Orb of Greater Damage',18,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Summoning */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Orb of Summoning',3,1,1,14,-1,150,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Rageful Blow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Orb of Rageful Blow',78,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Impale */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Orb of Impale',20,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Greater Fortitude */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Orb of Greater Fortitude',60,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Jewel of Chaos */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Jewel of Chaos',12,1,1,14,-1,0,1,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Orb of Fire Slash */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Orb of Fire Slash',60,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Penetration */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Orb of Penetration',64,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Ice Arrow */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Orb of Ice Arrow',81,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Orb of Death Stab */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (19,'Orb of Death Stab',72,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of FireBurst */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (21,'Scroll of FireBurst',74,1,2,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Summon */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (22,'Scroll of Summon',98,1,2,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Critical Damage */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (23,'Scroll of Critical Damage',82,1,2,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Electric Spark */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (24,'Scroll of Electric Spark',92,1,2,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Gem of Secret */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (26,'Gem of Secret',0,1,1,14,-1,0,1,0,0,0,1,0,0,0,0,12,0,0,0,0,1,0);
+
+/* Fire Scream Scroll */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (35,'Fire Scream Scroll',102,1,2,14,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Poison */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (0,'Scroll of Poison',10,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Meteorite */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (1,'Scroll of Meteorite',11,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Lighting */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (2,'Scroll of Lighting',8,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Fire Ball */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (3,'Scroll of Fire Ball',5,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Flame */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (4,'Scroll of Flame',15,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Teleport */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (5,'Scroll of Teleport',17,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Ice */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (6,'Scroll of Ice',20,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Twister */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (7,'Scroll of Twister',22,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Evil Spirit */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (8,'Scroll of Evil Spirit',25,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Hellfire */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (9,'Scroll of Hellfire',30,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Power Wave */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (10,'Scroll of Power Wave',9,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Aqua Beam */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Scroll of Aqua Beam',74,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Cometfall */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (12,'Scroll of Cometfall',80,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Inferno */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (13,'Scroll of Inferno',88,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Teleport Ally */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Scroll of Teleport Ally',83,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Soul Barrier */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (15,'Scroll of Soul Barrier',77,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Decay */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (16,'Scroll of Decay',96,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Ice Storm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (17,'Scroll of Ice Storm',93,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Scroll of Nova */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (18,'Scroll of Nova',100,1,2,15,-1,0,0,0,0,0,1,0,0,0,0,15,0,0,0,0,1,0);
+
+/* Sapphire Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Sapphire Armor',150,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Sapphire Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Sapphire Pants',140,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Sapphire Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Sapphire Gloves',135,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Sapphire Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Sapphire Boots',139,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Shadow Gold Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Shadow Gold Helm',145,2,2,7,1,0,0,1,0,1,1,0,0,1,0,7,0,0,0,0,1,0);
+
+/* Shadow Gold Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Shadow Gold Armor',151,2,3,8,1,0,0,1,0,1,1,0,0,1,0,8,0,0,0,0,1,0);
+
+/* Shadow Gold Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Shadow Gold Pants',140,2,2,9,1,0,0,1,0,1,1,0,0,1,0,9,0,0,0,0,1,0);
+
+/* Shadow Gold Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Shadow Gold Gloves',136,2,2,10,1,0,0,1,0,1,1,0,0,1,0,10,0,0,0,0,1,0);
+
+/* Shadow Gold Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Shadow Gold Boots',143,2,2,11,1,0,0,1,0,1,1,0,0,1,0,11,0,0,0,0,1,0);
+
+/* Jewel of Soul */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Jewel of Soul',1,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Crest of Monarch */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (14,'Crest of Monarch',17,1,2,12,-1,0,0,0,0,0,1,0,0,0,0,14,1,0,0,0,1,0);
+
+/* Silver Medal */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Silver Medal',10,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,5,0,0,0,1,0);
+
+/* Gold Medal */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Gold Medal',10,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,6,0,0,0,1,0);
+
+
+/* FireCracker */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'FireCracker',10,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,2,0,0,0,1,0);
+
+/* Heart Of Love */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Heart Of Love',10,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,3,0,0,0,1,0);
+
+/* Box Of Kundun +1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box Of Kundun +1',10,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,8,0,0,0,1,0);
+
+/* Box Of Kundun +2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box Of Kundun +2',13,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,9,0,0,0,1,0);
+
+/* Box Of Kundun +3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box Of Kundun +3',15,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,10,0,0,0,1,0);
+
+/* Box Of Kundun +4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box Of Kundun +4',17,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,11,0,0,0,1,0);
+
+/* Box Of Kundun +5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (11,'Box Of Kundun +5',20,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,12,12,0,0,0,1,0);
+
+/* Jewel Of Bless Bundle +1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Jewel Of Bless Bundle +1',25,1,1,14,-1,0,1,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel Of Bless Bundle +2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Jewel Of Bless Bundle +2',50,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,13,1,0,0,0,1,0);
+
+/* Jewel Of Bless Bundle +3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (30,'Jewel Of Bless Bundle +3',75,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,13,2,0,0,0,1,0);
+
+/* Jewel Of Soul Bundle +1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Jewel Of Soul Bundle +1',25,1,1,14,-1,0,1,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Jewel Of Soul Bundle +2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Jewel Of Soul Bundle +2',50,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,13,1,0,0,0,1,0);
+
+/* Jewel Of Soul Bundle +3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (31,'Jewel Of Soul Bundle +3',75,1,1,14,-1,0,0,0,0,0,1,0,0,0,0,13,2,0,0,0,1,0);
+
+/* Storm Wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (36,'Storm Wings',250,4,3,14,4,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Space wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (37,'Space wings',250,4,3,14,4,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Illusion Wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (38,'Illusion Wings',250,4,3,14,4,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Hurricane Wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (39,'Hurricane Wings',250,4,3,14,4,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Mantle Of Monarch */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (40,'Mantle Of Monarch',280,2,4,14,4,0,0,1,0,1,1,0,0,1,0,14,0,0,0,0,1,0);
+
+/* Isis Crystal */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (52,'Isis Crystal',0,1,2,12,-1,0,0,0,0,0,1,0,0,0,0,13,0,0,0,0,1,0);
+
+/* Condor Flame */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (53,'Condor Flame',0,1,2,12,-1,0,0,0,0,0,1,0,0,0,0,14,0,0,0,0,1,0);
+
+/* Flame Of Death Vim Knight */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (65,'Flame Of Death Vim Knight',0,1,1,13,-1,0,0,0,0,0,1,0,0,0,0,14,0,0,0,0,1,0);
+
+/* Horn Of Hell Maine */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (66,'Horn Of Hell Maine',0,1,2,13,-1,0,0,0,0,0,1,0,0,0,0,14,0,0,0,0,1,0);
+
+/* Feather of Phoenix Of Darkness */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class) VALUES (67,'Feather of Phoenix Of Darkness',0,1,2,13,-1,0,0,0,0,0,1,0,0,0,0,14,0,0,0,0,1,0);
+
+
+/* Book of Sahamut */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (21,'Book of Sahamut',72,1,2,5,0,0,0,1,0,1,1,0,0,1,0,15,0,0,0,0,1,0,0);
+
+/* Book of Neil */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (22,'Book of Neil',82,1,2,5,0,0,0,1,0,1,1,0,0,1,0,15,0,0,0,0,1,0,0);
+
+/* Book of Ghost Phantom */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (23,'Book of Ghost Phantom',82,1,2,5,0,0,0,1,0,1,1,0,0,1,0,15,0,0,0,0,1,0,0);
+
+/* Mistery Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (39,'Mistery Helm',1,2,2,7,1,0,0,1,0,1,36,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Red Wing Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (40,'Red Wing Helm',1,2,2,7,1,0,0,1,0,1,42,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Ancient Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Ancient Helm',1,2,2,7,1,0,0,1,0,1,54,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Black Rose Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Black Rose Helm',1,2,2,7,1,0,0,1,1,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Black Rose Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Black Rose Helm',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Lilium Helm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (44,'Lilium Helm',1,2,2,7,1,0,0,1,0,1,84,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (45,'Titan Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (46,'Brave Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #. */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Seraphim Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (50,'Faith Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Paewang Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* S4 New Helm #6 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (52,'Hades Helm ',1,2,2,7,1,0,0,1,0,1,64,0,0,1,0,7,0,0,0,0,1,0,0);
+
+/* Mistery Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (39,'Mistery Armor',1,2,2,8,1,0,0,1,0,1,36,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Red Wing Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (40,'Red Wing Armor',1,2,2,8,1,0,0,1,0,1,42,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Ancient Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Ancient Armor',1,2,2,8,1,0,0,1,0,1,54,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Black Rose Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Black Rose Armor',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Aura Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Aura Armor',1,2,2,8,1,0,0,1,0,1,74,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Lilium Armor */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (44,'Lilium Armor',1,2,2,8,1,0,0,1,0,1,84,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* S4 New Armor #1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (45,'Titan armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (46,'Brave armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (47,'Destory armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (48,'Phantom armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Seraphim armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #6 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (50,'Faith armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #7 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Paewang armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+/* S4 New Armor #8 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (52,'Hades armor ',1,2,2,8,1,0,0,1,0,1,64,0,0,1,0,8,0,0,0,0,1,0,0);
+
+/* Mistery Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (39,'Mistery Pants',1,2,2,9,1,0,0,1,0,1,36,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* Red Wing Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (40,'Red Wing Pants',1,2,2,9,1,0,0,1,0,1,42,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* Ancient Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Ancient Pants',1,2,2,9,1,0,0,1,0,1,54,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* Black Rose Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Black Rose Pants',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* Aura Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Aura Pants',1,2,2,9,1,0,0,1,0,1,74,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* Lilium Pants */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (44,'Lilium Pants',1,2,2,9,1,0,0,1,0,1,84,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* S4 New pants #1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (45,'Titan pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (46,'Brave pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (47,'Destory pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (48,'Phantom pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Seraphim pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #6 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (50,'Faith pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #7 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Paewang pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+/* S4 New pants #8 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (52,'Hades pants ',1,2,2,9,1,0,0,1,0,1,64,0,0,1,0,9,0,0,0,0,1,0,0);
+
+/* MisteryGloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (39,'MisteryGloves',1,2,2,10,1,0,0,1,0,1,36,0,0,1,0,10,0,0,0,0,1,0,0);
+
+/* Red Wing Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (40,'Red Wing Gloves',1,2,2,10,1,0,0,1,0,1,42,0,0,1,0,10,0,0,0,0,1,0,0);
+
+/* Ancient Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Ancient Gloves',1,2,2,10,1,0,0,1,0,1,54,0,0,1,0,10,0,0,0,0,1,0,0);
+
+/* Black Rose Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Black Rose Gloves',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+
+/* Aura Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Aura Gloves',1,2,2,10,1,0,0,1,0,1,74,0,0,1,0,10,0,0,0,0,1,0,0);
+
+/* Lilium Gloves */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (44,'Lilium Gloves',1,2,2,10,1,0,0,1,0,1,84,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (45,'Titan gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (46,'Brave gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (47,'Destory gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (48,'Phantom gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Seraphim gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #6 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (50,'Faith gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #7 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Paewang gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* S4 New gloves #8 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (52,'Hades gloves ',1,2,2,10,1,0,0,1,0,1,64,0,0,1,0,10,0,0,0,0,1,0,0);
+/* Mistery Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (39,'Mistery Boots',1,2,2,11,1,0,0,1,0,1,36,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Red Wing Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (40,'Red Wing Boots',1,2,2,11,1,0,0,1,0,1,42,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Ancient Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Ancient Boots',1,2,2,11,1,0,0,1,0,1,54,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Black Rose Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Black Rose Boots',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Aura Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Aura Boots',1,2,2,11,1,0,0,1,0,1,74,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Lilium Boots */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (44,'Lilium Boots',1,2,2,11,1,0,0,1,0,1,84,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #1 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (45,'Titan boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #2 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (46,'Brave boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #3 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (47,'Destory boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #4 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (48,'Phantom boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #5 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Seraphim boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #6 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (50,'Faith boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #7 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Paewang boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+/* S4 New boots #8 */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (52,'Hades boots ',1,2,2,11,1,0,0,1,0,1,64,0,0,1,0,11,0,0,0,0,1,0,0);
+
+/* Misery Wings  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (41,'Misery Wings ',1,4,3,14,4,0,0,1,0,1,200,0,0,1,0,14,0,0,0,0,1,0,0);
+
+/* Despair Wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (42,'Despair Wings - B.Sum',1,4,3,14,4,0,0,1,0,1,200,0,0,1,0,14,0,0,0,0,1,0,0);
+
+/* Dimension Wings */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (43,'Dimension Wings - D.Sum',1,4,3,14,4,0,0,1,0,1,200,0,0,1,0,14,0,0,0,0,1,0,0);
+
+/* Mistery Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (14,'Mistery Staff ',1,1,4,5,0,90,70,1,0,1,50,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Violent Wind Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (15,'Violent Wind Staff ',1,1,4,5,0,100,80,1,0,1,60,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Red Wing Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (16,'Red Wing Staff ',1,1,4,5,0,120,100,1,0,1,65,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Ancient Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (17,'Ancient Staff ',1,1,4,5,0,150,120,1,0,1,81,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Black Rose Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (18,'Black Rose Staff ',1,1,4,5,0,170,130,1,0,1,90,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Aura Staff  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (19,'Aura Staff ',1,1,4,5,0,180,140,1,0,1,100,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Lilium Staff*/
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (20,'Lilium Staff ',1,1,4,5,0,200,170,1,0,1,110,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Deadly Staff*/
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (30,'Deadly Staff ',1,1,4,5,0,200,170,1,0,1,110,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Imperial Staff*/
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (31,'Imperial Staff ',1,1,4,5,0,200,170,1,0,1,110,0,0,1,0,5,0,0,0,0,1,0,0);
+
+/* Scroll of Drain Life  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (19,'Scroll of Drain Life ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of Chain Lightning  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (20,'Scroll of Chain Lightning ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of Electric Surge  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (21,'Scroll of Electric Surge ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of Damage Reflex  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (22,'Scroll of Damage Reflex ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of Night  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (23,'Scroll of Night ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of Sleep  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (24,'Scroll of Sleep ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of MagicSpeed Up  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (25,'Scroll of MagicSpeed Up ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of MagicDefense Up  */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (26,'Scroll of MagicDefense Up ',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of ??? */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (27,'Scroll of ???',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of ??? */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (29,'Scroll of ???',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Scroll of ElectiC Storm */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (28,'Scroll of ElectiC Storm',1,1,2,15,-1,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,1,0,0);
+
+/* Old Pergamin */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (49,'Old Pergamin',1,1,1,12,-1,0,0,0,0,1,0,0,0,0,0,12,0,0,0,0,1,0,0);
+
+/* Illusion Pergamin */
+INSERT INTO [InventoryEdit] (id,name,credits,X,Y,type,ex_type,str,agi,luck,skill,hasLevel,default_durability,nrg,cmd,hasOption,optionType,category,stickLevel,maxitop,maxitlv,maxitxl,cansellitem,class,groupid) VALUES (51,'Illusion Pergamin',1,2,2,12,-1,0,0,0,0,1,1,0,0,0,0,12,0,0,0,0,1,0,0);
